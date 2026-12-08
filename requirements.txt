@@ -9,3 +9,6 @@ lightgbm
 catboost
 shap
 umap-learn
+datasets
+sentence-transformers
+rank_bm25
