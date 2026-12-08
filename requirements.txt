@@ -12,3 +12,5 @@ umap-learn
 datasets
 sentence-transformers
 rank_bm25
+ollama
+groq
