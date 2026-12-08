@@ -1,0 +1,51 @@
+ticket,true_label,ollama_pred,ollama_latency_s,ollama_correct,groq_pred,groq_latency_s,groq_correct
+help me use the {{Account Type}} profile,ACCOUNT,ACCOUNT,0.677,True,ACCOUNT,1.851,True
+"I want to edit order {{Order Number}}, help me",ORDER,ORDER,0.618,True,ORDER,0.709,True
+"I want to check my restitution status, I need help",REFUND,REFUND,0.586,True,REFUND,0.425,True
+"I don't understand you, I want help contacting a human agent",CONTACT,CONTACT,0.539,True,CONTACT,0.731,True
+"I would like to close my standard account, can you help me?",ACCOUNT,ACCOUNT,0.544,True,ACCOUNT,0.427,True
+I am trying to submit a new shipping address,SHIPPING,DELIVERY,0.557,False,SHIPPING,0.269,True
+leaving review for a service,FEEDBACK,FEEDBACK,0.537,True,FEEDBACK,0.637,True
+help with deleting some items from my last order,ORDER,ORDER,0.51,True,ORDER,0.419,True
+assistance to see in which cases can I ask to be reimbursed,REFUND,REFUND,0.67,True,REFUND,0.197,True
+assistance earning an item,ORDER,ORDER,0.374,True,ACCOUNT,0.984,False
+i have to speak with a bloody human agent,CONTACT,CONTACT,0.49,True,CONTACT,0.372,True
+is there an address to leave an opinion ?,FEEDBACK,FEEDBACK,0.636,True,FEEDBACK,0.419,True
+check invoices from eleven months ago,INVOICE,INVOICE,0.556,True,INVOICE,0.536,True
+I want to see in what cases can I request my money back,REFUND,REFUND,0.642,True,REFUND,0.415,True
+I have to report signup issues,ACCOUNT,ACCOUNT,0.576,True,ACCOUNT,0.376,True
+i dont know how to check the current status of my rebate,REFUND,ORDER,0.512,False,REFUND,0.529,True
+watn assistance removing a standard account,ACCOUNT,ACCOUNT,0.499,True,ACCOUNT,0.57,True
+need supports trying to modify my delivery address,SHIPPING,DELIVERY,0.71,False,DELIVERY,0.412,False
+"I want to check the payment modalities, I need  help",PAYMENT,PAYMENT,0.963,True,PAYMENT,0.742,True
+wanna  use the {{Account Type}} profile help me,ACCOUNT,ACCOUNT,0.48,True,ACCOUNT,0.483,True
+see the status of my subscription to ur newsleyter,SUBSCRIPTION,SUBSCRIPTION,0.532,True,SUBSCRIPTION,0.496,True
+can you tell me about the subscription to your newsletter?,SUBSCRIPTION,SUBSCRIPTION,0.533,True,SUBSCRIPTION,0.181,True
+is it possible to download my damn invoices from {{Person Name}},INVOICE,INVOICE,0.625,True,INVOICE,0.506,True
+how could I inform of a sign-up issue?,ACCOUNT,SUBSCRIPTION,0.608,False,ACCOUNT,0.18,True
+can you help me to cancel purchase {{Order Number}}?,ORDER,CANCEL,0.524,False,CANCEL,0.202,False
+could ya help me to solve an issue with payments,PAYMENT,PAYMENT,0.595,True,PAYMENT,0.387,True
+I want assistance to purchase a few of your item,ORDER,ORDER,0.506,True,ORDER,0.609,True
+how to check the current status of order {{Order Number}}?,ORDER,ORDER,0.537,True,ORDER,0.626,True
+I need to leave some fedeback about a product,FEEDBACK,FEEDBACK,0.632,True,FEEDBACK,0.543,True
+I have to check what shipment methods you offer,DELIVERY,DELIVERY,0.524,True,SHIPPING,0.641,False
+what are the available shipment options?,DELIVERY,SHIPPING,0.552,False,SHIPPING,0.52,False
+i need help to see the early termination penalty,CANCEL,PAYMENT,0.663,False,SUBSCRIPTION,0.609,False
+is it possible to see your available payment methods?,PAYMENT,PAYMENT,0.626,True,PAYMENT,0.672,True
+I want help seeing when will my item arrive,DELIVERY,DELIVERY,0.576,True,DELIVERY,0.475,True
+i dont know what to do to notify of an issue with a sign-up,ACCOUNT,ACCOUNT,0.628,True,ACCOUNT,0.631,True
+how can I order some products?,ORDER,ORDER,0.442,True,ORDER,0.429,True
+i exepct a compensation of {{Currency Symbol}}{{Refund Amount}},REFUND,REFUND,0.701,True,REFUND,0.563,True
+can I place an ordewr from {{Delivery Country}}?,DELIVERY,ORDER,0.591,False,ORDER,0.405,False
+need  help to talk with a person,CONTACT,CONTACT,0.436,True,CONTACT,0.444,True
+how can i file a consumre claim against ur organization,FEEDBACK,PAYMENT,0.508,False,FEEDBACK,0.553,True
+I cannot retrieve the bloody PIN code of my profile,ACCOUNT,ACCOUNT,0.518,True,ACCOUNT,0.436,True
+I do not know how to check the cancellation  penalties,CANCEL,PAYMENT,0.593,False,CANCEL,0.522,True
+where to notify of problems with sign-up?,ACCOUNT,ACCOUNT,0.472,True,ACCOUNT,0.714,True
+look for my damn bill from {{Person Name}},INVOICE,INVOICE,0.581,True,INVOICE,0.418,True
+give me information about the deletion of my {{Account Type}} account,ACCOUNT,ACCOUNT,0.543,True,ACCOUNT,1.083,True
+I cannot change the addreas,SHIPPING,ADDRESS,0.461,False,ACCOUNT,0.511,False
+check allowed payment methods,PAYMENT,PAYMENT,0.499,True,PAYMENT,0.456,True
+i need assistance changing to the {{Account Type}} account,ACCOUNT,ACCOUNT,0.467,True,ACCOUNT,0.478,True
+help to get my bills from {{Person Name}},INVOICE,INVOICE,0.568,True,INVOICE,0.629,True
+see what hours i can reach customer service,CONTACT,CONTACT,0.739,True,CONTACT,0.442,True
