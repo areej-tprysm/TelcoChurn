@@ -1,0 +1,135 @@
+id,valid,tok_in,tok_out,latency,expected_category,pred_category,expected_urgency,pred_urgency,expected_sentiment,pred_sentiment,summary,suggested_action,raw
+1,True,763,59,10.05994701385498,PAYMENT,PAYMENT,high,high,negative,negative,Customer was charged twice for the same order and wants it fixed immediately.,Verify the duplicate charge and issue a refund for the extra payment.,"{""category"": ""PAYMENT"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer was charged twice for the same order and wants it fixed immediately."", ""suggested_action"": ""Verify the duplicate charge and issue a refund for the extra payment.""}"
+2,True,760,67,8.851197719573975,PAYMENT,PAYMENT,low,low,neutral,neutral,Customer is asking which payment methods are accepted.,"List the accepted payment methods, including PayPal.","```json
+{
+  ""category"": ""PAYMENT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking which payment methods are accepted."",
+  ""suggested_action"": ""List the accepted payment methods, including PayPal.""
+}
+```"
+3,True,756,61,40.53431582450867,PAYMENT,PAYMENT,high,high,negative,negative,Customer cannot complete checkout because their card is being declined.,Help the customer troubleshoot the payment failure or offer alternative payment methods.,"```json
+{""category"": ""PAYMENT"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer cannot complete checkout because their card is being declined."", ""suggested_action"": ""Help the customer troubleshoot the payment failure or offer alternative payment methods.""}
+```"
+4,True,760,74,1.6956689357757568,REFUND,REFUND,high,medium,negative,negative,Customer is angry about a delayed refund for shoes returned 3 weeks ago.,Check the return status and process the refund immediately.,"```json
+{
+  ""category"": ""REFUND"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is angry about a delayed refund for shoes returned 3 weeks ago."",
+  ""suggested_action"": ""Check the return status and process the refund immediately.""
+}
+```"
+5,True,752,70,5.9077308177948,REFUND,REFUND,low,low,neutral,neutral,Customer asks about the refund policy for opened items.,Provide the details of the refund policy regarding opened items.,"```json
+{
+  ""category"": ""REFUND"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer asks about the refund policy for opened items."",
+  ""suggested_action"": ""Provide the details of the refund policy regarding opened items.""
+}
+```"
+6,True,754,57,1.4116547107696533,REFUND,REFUND,low,low,positive,positive,Customer received their refund quickly and is thankful.,"Acknowledge the message, no further action needed.","```json
+{""category"": ""REFUND"", ""urgency"": ""low"", ""sentiment"": ""positive"", ""summary"": ""Customer received their refund quickly and is thankful."", ""suggested_action"": ""Acknowledge the message, no further action needed.""}
+```"
+7,True,762,70,1.0793824195861816,ORDER,ORDER,high,high,negative,negative,Customer is anxious about a delayed order that hasn't updated in 5 days and is needed by Friday.,Check the tracking status with the carrier and provide an update or escalate the delivery issue.,"{""category"": ""ORDER"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer is anxious about a delayed order that hasn't updated in 5 days and is needed by Friday."", ""suggested_action"": ""Check the tracking status with the carrier and provide an update or escalate the delivery issue.""}"
+8,True,761,65,1.2664375305175781,ORDER,ORDER,medium,medium,neutral,neutral,Customer wants to add an item to an order placed this morning.,Check if the order can be modified and guide the customer on adding the item.,"```json
+{""category"": ""ORDER"", ""urgency"": ""medium"", ""sentiment"": ""neutral"", ""summary"": ""Customer wants to add an item to an order placed this morning."", ""suggested_action"": ""Check if the order can be modified and guide the customer on adding the item.""}
+```"
+9,True,758,65,7.781433820724487,ORDER,ORDER,medium,medium,neutral,neutral,Customer wants to cancel order #48213 because they ordered the wrong size.,Cancel order #48213 if it has not been fulfilled yet.,"{""category"": ""ORDER"", ""urgency"": ""medium"", ""sentiment"": ""neutral"", ""summary"": ""Customer wants to cancel order #48213 because they ordered the wrong size."", ""suggested_action"": ""Cancel order #48213 if it has not been fulfilled yet.""}"
+10,True,755,73,1.6752336025238037,DELIVERY,DELIVERY,low,low,neutral,neutral,Customer is asking about shipping to Canada and delivery timeframes.,Provide information on shipping availability to Canada and standard delivery times.,"```json
+{
+  ""category"": ""DELIVERY"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking about shipping to Canada and delivery timeframes."",
+  ""suggested_action"": ""Provide information on shipping availability to Canada and standard delivery times.""
+}
+```"
+11,True,753,54,7.198306560516357,DELIVERY,DELIVERY,low,low,neutral,neutral,Customer is asking about available delivery options and express shipping.,"Provide information on available delivery methods, including express shipping.","{""category"": ""DELIVERY"", ""urgency"": ""low"", ""sentiment"": ""neutral"", ""summary"": ""Customer is asking about available delivery options and express shipping."", ""suggested_action"": ""Provide information on available delivery methods, including express shipping.""}"
+12,True,761,67,28.10683512687683,SHIPPING,SHIPPING,medium,medium,neutral,neutral,Customer wants to update the shipping address on their account before the next order.,Guide the customer on how to update their shipping address in their account settings.,"```json
+{""category"": ""SHIPPING"", ""urgency"": ""medium"", ""sentiment"": ""neutral"", ""summary"": ""Customer wants to update the shipping address on their account before the next order."", ""suggested_action"": ""Guide the customer on how to update their shipping address in their account settings.""}
+```"
+13,True,763,68,1.5587668418884277,SHIPPING,SHIPPING,high,high,negative,negative,Customer updated their address but the system shows the old one and the order ships tomorrow.,Manually update the shipping address on the order before it ships tomorrow.,"```json
+{""category"": ""SHIPPING"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer updated their address but the system shows the old one and the order ships tomorrow."", ""suggested_action"": ""Manually update the shipping address on the order before it ships tomorrow.""}
+```"
+14,True,757,82,4.407849550247192,ACCOUNT,ACCOUNT,high,high,negative,negative,Customer cannot log in and password reset emails are not arriving after multiple attempts.,Verify the account status and manually trigger a password reset link or assist the customer in regaining access.,"```json
+{
+  ""category"": ""ACCOUNT"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer cannot log in and password reset emails are not arriving after multiple attempts."",
+  ""suggested_action"": ""Verify the account status and manually trigger a password reset link or assist the customer in regaining access.""
+}
+```"
+15,True,753,57,15.337913751602173,ACCOUNT,ACCOUNT,low,medium,neutral,neutral,Customer is asking how to delete their account and data.,Provide instructions on how to delete an account or process the account deletion request.,"{""category"": ""ACCOUNT"", ""urgency"": ""medium"", ""sentiment"": ""neutral"", ""summary"": ""Customer is asking how to delete their account and data."", ""suggested_action"": ""Provide instructions on how to delete an account or process the account deletion request.""}"
+16,True,755,59,1.6691460609436035,ACCOUNT,ACCOUNT,medium,medium,neutral,neutral,Customer wants to update the email address on their profile.,Help the customer update the email address associated with their account.,"```json
+{""category"": ""ACCOUNT"", ""urgency"": ""medium"", ""sentiment"": ""neutral"", ""summary"": ""Customer wants to update the email address on their profile."", ""suggested_action"": ""Help the customer update the email address associated with their account.""}
+```"
+17,True,754,66,14.585765600204468,CANCEL,CANCEL,low,low,neutral,neutral,Customer is inquiring about early cancellation fees.,Provide the details regarding cancellation fees before contract ends.,"```json
+{
+  ""category"": ""CANCEL"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is inquiring about early cancellation fees."",
+  ""suggested_action"": ""Provide the details regarding cancellation fees before contract ends.""
+}
+```"
+18,True,761,70,7.014136791229248,CANCEL,CANCEL,medium,medium,negative,negative,Customer is asking about cancellation costs and is unhappy with the service.,Provide the cancellation fee details and plan terms.,"```json
+{
+  ""category"": ""CANCEL"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is asking about cancellation costs and is unhappy with the service."",
+  ""suggested_action"": ""Provide the cancellation fee details and plan terms.""
+}
+```"
+19,True,763,62,5.0533974170684814,CONTACT,CONTACT,high,high,negative,negative,Customer is frustrated with the chatbot and demands to speak with a human agent immediately.,Transfer the chat to a live support agent immediately.,"```json
+{""category"": ""CONTACT"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer is frustrated with the chatbot and demands to speak with a human agent immediately."", ""suggested_action"": ""Transfer the chat to a live support agent immediately.""}
+```"
+20,True,749,55,1.3131096363067627,CONTACT,CONTACT,low,low,neutral,neutral,Customer is asking for the customer service hours.,Provide the customer service hours and available contact methods.,"```json
+{""category"": ""CONTACT"", ""urgency"": ""low"", ""sentiment"": ""neutral"", ""summary"": ""Customer is asking for the customer service hours."", ""suggested_action"": ""Provide the customer service hours and available contact methods.""}
+```"
+21,True,756,73,13.966730833053589,INVOICE,INVOICE,medium,low,neutral,neutral,Customer is requesting a copy of their March invoice for expenses.,Locate and send the March invoice to the customer.,"```json
+{
+  ""category"": ""INVOICE"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is requesting a copy of their March invoice for expenses."",
+  ""suggested_action"": ""Locate and send the March invoice to the customer.""
+}
+```"
+22,True,764,69,1.6659324169158936,INVOICE,INVOICE,high,high,neutral,negative,Customer cannot find last month's invoice and needs it for their accountant by tomorrow.,Locate and send last month's invoice to the customer immediately.,"```json
+{""category"": ""INVOICE"", ""urgency"": ""high"", ""sentiment"": ""negative"", ""summary"": ""Customer cannot find last month's invoice and needs it for their accountant by tomorrow."", ""suggested_action"": ""Locate and send last month's invoice to the customer immediately.""}
+```"
+23,True,756,64,4.667780876159668,SUBSCRIPTION,SUBSCRIPTION,medium,medium,negative,negative,Customer wants to unsubscribe from the newsletter due to receiving too many emails.,Remove the customer's email address from the newsletter mailing list.,"```json
+{""category"": ""SUBSCRIPTION"", ""urgency"": ""medium"", ""sentiment"": ""negative"", ""summary"": ""Customer wants to unsubscribe from the newsletter due to receiving too many emails."", ""suggested_action"": ""Remove the customer's email address from the newsletter mailing list.""}
+```"
+24,True,755,55,1.1957974433898926,SUBSCRIPTION,SUBSCRIPTION,low,low,positive,positive,Customer wants to know how to sign up for the newsletter.,Provide the link or instructions to subscribe to the newsletter.,"{""category"": ""SUBSCRIPTION"", ""urgency"": ""low"", ""sentiment"": ""positive"", ""summary"": ""Customer wants to know how to sign up for the newsletter."", ""suggested_action"": ""Provide the link or instructions to subscribe to the newsletter.""}"
+25,True,755,59,5.5263025760650635,FEEDBACK,FEEDBACK,low,low,positive,positive,Customer compliments the helpful chat agent from yesterday.,Thank the customer and pass the positive feedback to the support team.,"```json
+{""category"": ""FEEDBACK"", ""urgency"": ""low"", ""sentiment"": ""positive"", ""summary"": ""Customer compliments the helpful chat agent from yesterday."", ""suggested_action"": ""Thank the customer and pass the positive feedback to the support team.""}
+```"
+26,True,756,55,1.9192745685577393,FEEDBACK,FEEDBACK,medium,medium,negative,negative,Customer is complaining about a rude delivery driver.,Review the complaint about the delivery driver and follow up with the customer.,"{""category"": ""FEEDBACK"", ""urgency"": ""medium"", ""sentiment"": ""negative"", ""summary"": ""Customer is complaining about a rude delivery driver."", ""suggested_action"": ""Review the complaint about the delivery driver and follow up with the customer.""}"
+27,True,754,74,6.351995944976807,FEEDBACK,FEEDBACK,low,low,neutral,neutral,Customer is asking where they can leave a product review.,Provide instructions or a link on how the customer can leave a review.,"```json
+{
+  ""category"": ""FEEDBACK"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking where they can leave a product review."",
+  ""suggested_action"": ""Provide instructions or a link on how the customer can leave a review.""
+}
+```"
+28,True,755,76,13.331225872039795,PAYMENT,PAYMENT,high,high,negative,negative,"Customer's bank account was charged, but the order status shows unpaid.",Verify the payment transaction and update the order status to paid.,"```json
+{
+  ""category"": ""PAYMENT"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer's bank account was charged, but the order status shows unpaid."",
+  ""suggested_action"": ""Verify the payment transaction and update the order status to paid.""
+}
+```"
+29,True,757,69,2.928072452545166,ORDER,ORDER,medium,medium,positive,positive,Customer is excited about their first order and wants to know if they can change the item's colour.,Check if the order can still be modified and inform the customer about colour change options.,"{""category"": ""ORDER"", ""urgency"": ""medium"", ""sentiment"": ""positive"", ""summary"": ""Customer is excited about their first order and wants to know if they can change the item's colour."", ""suggested_action"": ""Check if the order can still be modified and inform the customer about colour change options.""}"
+30,True,759,60,3.0159857273101807,REFUND,REFUND,low,low,neutral,neutral,Customer is asking about the processing time for refunds to appear on their card.,Provide the standard timeframe for refund processing.,"```json
+{""category"": ""REFUND"", ""urgency"": ""low"", ""sentiment"": ""neutral"", ""summary"": ""Customer is asking about the processing time for refunds to appear on their card."", ""suggested_action"": ""Provide the standard timeframe for refund processing.""}
+```"

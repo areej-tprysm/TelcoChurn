@@ -1,0 +1,11 @@
+Read the customer support ticket below and return a JSON object with these feilds:
+category, urgency, sentiment, summary, suggested_action.
+
+category must be one of: ACCOUNT, CANCEL, CONTACT, DELIVERY, FEEDBACK, INVOICE, ORDER, PAYMENT, REFUND, SHIPPING, SUBSCRIPTION
+urgency must be one of: low, medium, high
+sentiment must be one of: negative, neutral, positive
+summary is one short sentence. suggested_action is what the support agent should do next.
+
+Return only the JSON.
+
+Ticket: {ticket}
