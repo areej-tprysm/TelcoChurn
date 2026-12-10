@@ -2,3 +2,10 @@
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
+# MLflow local files
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Local exported MLflow model
+models/docker_model/
