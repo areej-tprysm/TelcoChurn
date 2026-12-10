@@ -2,7 +2,10 @@
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
+# MLflow local files
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Local exported MLflow model
+models/docker_model/

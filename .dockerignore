@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.git/
+.vscode/
+.env
+.env.*
+*.pyc
+mlflow.db
+mlruns/
+mlartifacts/
+models/docker_model/

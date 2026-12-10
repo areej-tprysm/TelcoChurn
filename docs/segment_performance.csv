@@ -1,0 +1,4 @@
+Contract,Customers,Accuracy,Precision,Recall,F1 Score
+Two year,336,0.967,0.0,0.0,0.0
+Month-to-month,773,0.521,0.47,0.964,0.631
+One year,300,0.737,0.241,0.556,0.336
