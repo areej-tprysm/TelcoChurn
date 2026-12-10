@@ -1,0 +1,7 @@
+Feature,Test,P-value,Drift
+tenure,KS,0.0,Yes
+MonthlyCharges,KS,0.0,Yes
+TotalCharges,KS,0.00218,Yes
+Contract,Chi-square,0.0,Yes
+PaymentMethod,Chi-square,0.39321,No
+InternetService,Chi-square,0.25558,No
