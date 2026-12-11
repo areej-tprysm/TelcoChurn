@@ -1,0 +1,30 @@
+{"id": 1, "ticket": "hi i got charged twice this month for the same order, pls fix asap this is the second time", "category": "PAYMENT", "urgency": "high", "sentiment": "negative"}
+{"id": 2, "ticket": "Can you tell me which payment methods you accept? Thinking of switching from card to paypal", "category": "PAYMENT", "urgency": "low", "sentiment": "neutral"}
+{"id": 3, "ticket": "my card keeps getting declined at checkout even though it works everywhere else", "category": "PAYMENT", "urgency": "high", "sentiment": "negative"}
+{"id": 4, "ticket": "I returned the shoes 3 weeks ago and still no refund. honestly this is ridiculous", "category": "REFUND", "urgency": "high", "sentiment": "negative"}
+{"id": 5, "ticket": "what's your refund policy for opened items?", "category": "REFUND", "urgency": "low", "sentiment": "neutral"}
+{"id": 6, "ticket": "Got my refund today, thanks for sorting it so fast!", "category": "REFUND", "urgency": "low", "sentiment": "positive"}
+{"id": 7, "ticket": "where is my order?? tracking hasnt moved in 5 days and I need it for friday", "category": "ORDER", "urgency": "high", "sentiment": "negative"}
+{"id": 8, "ticket": "I want to add one more item to the order I placed this morning, is that possible", "category": "ORDER", "urgency": "medium", "sentiment": "neutral"}
+{"id": 9, "ticket": "please cancel order #48213, I ordered the wrong size", "category": "ORDER", "urgency": "medium", "sentiment": "neutral"}
+{"id": 10, "ticket": "do you ship to Canada and how long does it usually take", "category": "DELIVERY", "urgency": "low", "sentiment": "neutral"}
+{"id": 11, "ticket": "what delivery options do you have? is there express?", "category": "DELIVERY", "urgency": "low", "sentiment": "neutral"}
+{"id": 12, "ticket": "I moved last week, need to change the shipping address on my account before my next order", "category": "SHIPPING", "urgency": "medium", "sentiment": "neutral"}
+{"id": 13, "ticket": "I updated my address but the system still shows the old one and my order ships tomorrow, help!!", "category": "SHIPPING", "urgency": "high", "sentiment": "negative"}
+{"id": 14, "ticket": "cant log in, password reset email never arrives. tried 4 times", "category": "ACCOUNT", "urgency": "high", "sentiment": "negative"}
+{"id": 15, "ticket": "how do I delete my account and all my data", "category": "ACCOUNT", "urgency": "low", "sentiment": "neutral"}
+{"id": 16, "ticket": "Want to change the email on my profile to my work one", "category": "ACCOUNT", "urgency": "medium", "sentiment": "neutral"}
+{"id": 17, "ticket": "is there a fee if I cancel before the contract ends", "category": "CANCEL", "urgency": "low", "sentiment": "neutral"}
+{"id": 18, "ticket": "how much will it cost me to get out of this plan? your service has been terrible", "category": "CANCEL", "urgency": "medium", "sentiment": "negative"}
+{"id": 19, "ticket": "I've been talking to a bot for 20 minutes. I want a human. NOW.", "category": "CONTACT", "urgency": "high", "sentiment": "negative"}
+{"id": 20, "ticket": "what are your customer service hours", "category": "CONTACT", "urgency": "low", "sentiment": "neutral"}
+{"id": 21, "ticket": "can I get a copy of my invoice from march for my expenses", "category": "INVOICE", "urgency": "medium", "sentiment": "neutral"}
+{"id": 22, "ticket": "I can't find last month's invoice anywhere in my account, my accountant needs it by tomorrow", "category": "INVOICE", "urgency": "high", "sentiment": "neutral"}
+{"id": 23, "ticket": "unsubscribe me from the newsletter, I get 3 emails a day", "category": "SUBSCRIPTION", "urgency": "medium", "sentiment": "negative"}
+{"id": 24, "ticket": "love your deals, how do I sign up for the newsletter?", "category": "SUBSCRIPTION", "urgency": "low", "sentiment": "positive"}
+{"id": 25, "ticket": "Just wanted to say the agent on chat yesterday was super helpful", "category": "FEEDBACK", "urgency": "low", "sentiment": "positive"}
+{"id": 26, "ticket": "I want to file a complaint about how rude the delivery driver was", "category": "FEEDBACK", "urgency": "medium", "sentiment": "negative"}
+{"id": 27, "ticket": "where can I leave a review for the product I bought", "category": "FEEDBACK", "urgency": "low", "sentiment": "neutral"}
+{"id": 28, "ticket": "money was taken from my bank but the order still shows unpaid", "category": "PAYMENT", "urgency": "high", "sentiment": "negative"}
+{"id": 29, "ticket": "placed my first order, so excited! can I still change the colour?", "category": "ORDER", "urgency": "medium", "sentiment": "positive"}
+{"id": 30, "ticket": "I'd like to know how long refunds take to show up on my card", "category": "REFUND", "urgency": "low", "sentiment": "neutral"}

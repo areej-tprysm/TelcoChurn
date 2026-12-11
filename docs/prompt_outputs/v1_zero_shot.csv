@@ -1,0 +1,213 @@
+id,valid,tok_in,tok_out,latency,expected_category,pred_category,expected_urgency,pred_urgency,expected_sentiment,pred_sentiment,summary,suggested_action,raw
+1,True,139,76,4.557509422302246,PAYMENT,INVOICE,high,high,negative,negative,The customer was mistakenly charged twice for the same order this month.,Verify the duplicate charge in the billing system and issue a refund for the extra payment immediately.,"{
+  ""category"": ""INVOICE"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""The customer was mistakenly charged twice for the same order this month."",
+  ""suggested_action"": ""Verify the duplicate charge in the billing system and issue a refund for the extra payment immediately.""
+}"
+2,True,136,89,3.3045494556427,PAYMENT,PAYMENT,low,low,neutral,neutral,Customer is asking about accepted payment methods with the intention of switching to PayPal.,"Provide a list of all accepted payment methods, specifically confirming if PayPal is supported, and offer assistance with updating their payment details.","```json
+{
+  ""category"": ""PAYMENT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking about accepted payment methods with the intention of switching to PayPal."",
+  ""suggested_action"": ""Provide a list of all accepted payment methods, specifically confirming if PayPal is supported, and offer assistance with updating their payment details.""
+}
+```"
+3,True,132,85,6.808241367340088,PAYMENT,PAYMENT,high,medium,negative,negative,Customer is unable to complete checkout because their valid credit card is being declined.,"Check payment gateway logs for the customer's account, verify billing details, and advise them on alternative payment methods or troubleshooting steps.","{
+  ""category"": ""PAYMENT"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is unable to complete checkout because their valid credit card is being declined."",
+  ""suggested_action"": ""Check payment gateway logs for the customer's account, verify billing details, and advise them on alternative payment methods or troubleshooting steps.""
+}"
+4,True,136,84,13.862160921096802,REFUND,REFUND,high,high,negative,negative,Customer is frustrated about not receiving a refund three weeks after returning shoes.,"Check the return status in the system, verify if the item was received at the warehouse, and process the refund immediately if applicable.","{
+  ""category"": ""REFUND"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is frustrated about not receiving a refund three weeks after returning shoes."",
+  ""suggested_action"": ""Check the return status in the system, verify if the item was received at the warehouse, and process the refund immediately if applicable.""
+}"
+5,True,129,71,6.2144012451171875,REFUND,REFUND,low,low,neutral,neutral,Customer is asking about the refund policy for opened items.,Provide the customer with the company's return and refund policy regarding opened merchandise.,"{
+  ""category"": ""REFUND"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking about the refund policy for opened items."",
+  ""suggested_action"": ""Provide the customer with the company's return and refund policy regarding opened merchandise.""
+}"
+6,True,131,67,5.072241544723511,REFUND,REFUND,low,low,positive,positive,The customer is thanking support for resolving their refund quickly.,Close the support ticket as the issue has been successfully resolved.,"{
+  ""category"": ""REFUND"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""positive"",
+  ""summary"": ""The customer is thanking support for resolving their refund quickly."",
+  ""suggested_action"": ""Close the support ticket as the issue has been successfully resolved.""
+}"
+7,True,138,91,6.251474380493164,ORDER,DELIVERY,high,high,negative,negative,Customer is anxious about a delayed order that hasn't updated in five days and is needed by Friday.,"Check the carrier status for tracking updates, contact the shipping partner if necessary, and reassure the customer regarding Friday's delivery timeline.","{
+  ""category"": ""DELIVERY"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is anxious about a delayed order that hasn't updated in five days and is needed by Friday."",
+  ""suggested_action"": ""Check the carrier status for tracking updates, contact the shipping partner if necessary, and reassure the customer regarding Friday's delivery timeline.""
+}"
+8,True,137,88,10.064131736755371,ORDER,ORDER,medium,medium,neutral,neutral,Customer is asking if they can add an additional item to an order placed this morning.,"Check if the order has been processed yet; if not, guide the customer on how to add the item or process the modification for them.","{
+  ""category"": ""ORDER"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking if they can add an additional item to an order placed this morning."",
+  ""suggested_action"": ""Check if the order has been processed yet; if not, guide the customer on how to add the item or process the modification for them.""
+}"
+9,True,134,81,3.370119571685791,ORDER,CANCEL,medium,medium,neutral,neutral,Customer is requesting to cancel order #48213 because they ordered the wrong size.,Process the cancellation for order #48213 and confirm the cancellation to the customer.,"{
+  ""category"": ""CANCEL"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is requesting to cancel order #48213 because they ordered the wrong size."",
+  ""suggested_action"": ""Process the cancellation for order #48213 and confirm the cancellation to the customer.""
+}"
+10,True,131,80,6.55336594581604,DELIVERY,SHIPPING,low,low,neutral,neutral,Customer is asking about shipping availability and delivery times to Canada.,"Provide information on shipping to Canada, including available carriers, estimated delivery timeframes, and any associated costs or customs details.","{
+  ""category"": ""SHIPPING"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking about shipping availability and delivery times to Canada."",
+  ""suggested_action"": ""Provide information on shipping to Canada, including available carriers, estimated delivery timeframes, and any associated costs or customs details.""
+}"
+11,True,130,78,1.8691978454589844,DELIVERY,DELIVERY,low,low,neutral,neutral,"Customer is asking about available delivery options, specifically express delivery.","Provide the customer with a list of available delivery methods, including express options, timeframes, and associated costs.","{
+  ""category"": ""DELIVERY"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking about available delivery options, specifically express delivery."",
+  ""suggested_action"": ""Provide the customer with a list of available delivery methods, including express options, timeframes, and associated costs.""
+}"
+12,True,137,79,1.3811118602752686,SHIPPING,SHIPPING,medium,medium,neutral,neutral,Customer needs to update their shipping address for upcoming orders following a recent move.,Guide the customer on how to update their shipping address in their account settings or update it for them.,"{
+  ""category"": ""SHIPPING"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer needs to update their shipping address for upcoming orders following a recent move."",
+  ""suggested_action"": ""Guide the customer on how to update their shipping address in their account settings or update it for them.""
+}"
+13,True,139,79,1.5780751705169678,SHIPPING,SHIPPING,high,high,negative,negative,"Customer updated their address, but the system displays the old one while the order ships tomorrow.",Immediately update the shipping address manually in the order management system before the package ships tomorrow.,"{
+  ""category"": ""SHIPPING"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer updated their address, but the system displays the old one while the order ships tomorrow."",
+  ""suggested_action"": ""Immediately update the shipping address manually in the order management system before the package ships tomorrow.""
+}"
+14,True,133,85,5.429260492324829,ACCOUNT,ACCOUNT,high,medium,negative,negative,Customer is unable to log in because the password reset email is not arriving after multiple attempts.,Manually trigger a password reset link for the user's account and verify their email address is correct in the system.,"{
+  ""category"": ""ACCOUNT"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is unable to log in because the password reset email is not arriving after multiple attempts."",
+  ""suggested_action"": ""Manually trigger a password reset link for the user's account and verify their email address is correct in the system.""
+}"
+15,True,129,91,2.962880849838257,ACCOUNT,ACCOUNT,low,low,neutral,neutral,Customer is asking for instructions on how to delete their account and associated data.,"Provide step-by-step instructions on how the customer can permanently delete their account and data, or offer to process the deletion for them if required by platform policy.","{
+  ""category"": ""ACCOUNT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking for instructions on how to delete their account and associated data."",
+  ""suggested_action"": ""Provide step-by-step instructions on how the customer can permanently delete their account and data, or offer to process the deletion for them if required by platform policy.""
+}"
+16,True,131,82,1.496959924697876,ACCOUNT,ACCOUNT,medium,low,neutral,neutral,Customer wants to update their profile email address to their work email.,Help the customer update the email address associated with their profile or provide instructions on how they can change it themselves in their account settings.,"{
+  ""category"": ""ACCOUNT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer wants to update their profile email address to their work email."",
+  ""suggested_action"": ""Help the customer update the email address associated with their profile or provide instructions on how they can change it themselves in their account settings.""
+}"
+17,True,130,72,1.3271684646606445,CANCEL,CANCEL,low,medium,neutral,neutral,Customer is inquiring about early termination fees for canceling their contract.,Provide the customer with the specific cancellation policy details regarding early termination fees for their contract.,"{
+  ""category"": ""CANCEL"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is inquiring about early termination fees for canceling their contract."",
+  ""suggested_action"": ""Provide the customer with the specific cancellation policy details regarding early termination fees for their contract.""
+}"
+18,True,137,72,11.344130039215088,CANCEL,CANCEL,medium,high,negative,negative,Customer is unhappy with the service and is asking about cancellation costs.,"Provide clear cancellation terms and associated costs, while offering assistance to address their dissatisfaction.","{
+  ""category"": ""CANCEL"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is unhappy with the service and is asking about cancellation costs."",
+  ""suggested_action"": ""Provide clear cancellation terms and associated costs, while offering assistance to address their dissatisfaction.""
+}"
+19,True,140,75,3.2869889736175537,CONTACT,CONTACT,high,high,negative,negative,Customer is frustrated with the chatbot and demands to speak with a human immediately.,Transfer the chat session to a live human support agent immediately and apologize for the delay.,"{
+  ""category"": ""CONTACT"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is frustrated with the chatbot and demands to speak with a human immediately."",
+  ""suggested_action"": ""Transfer the chat session to a live human support agent immediately and apologize for the delay.""
+}"
+20,True,125,65,1.265207052230835,CONTACT,CONTACT,low,low,neutral,neutral,Customer is asking for the customer service hours of operation.,Provide the customer service operating hours and available communication channels.,"{
+  ""category"": ""CONTACT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Customer is asking for the customer service hours of operation."",
+  ""suggested_action"": ""Provide the customer service operating hours and available communication channels.""
+}"
+21,True,132,70,9.45741581916809,INVOICE,INVOICE,medium,low,neutral,neutral,The customer is requesting a copy of their March invoice for expense reporting.,Locate and send the March invoice to the customer.,"{
+  ""category"": ""INVOICE"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""The customer is requesting a copy of their March invoice for expense reporting."",
+  ""suggested_action"": ""Locate and send the March invoice to the customer.""
+}"
+22,True,140,83,1.4735770225524902,INVOICE,INVOICE,high,high,neutral,negative,The customer is unable to locate last month's invoice in their account and urgently needs it for their accountant by tomorrow.,Locate the requested invoice and email it directly to the customer immediately.,"{
+  ""category"": ""INVOICE"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""The customer is unable to locate last month's invoice in their account and urgently needs it for their accountant by tomorrow."",
+  ""suggested_action"": ""Locate the requested invoice and email it directly to the customer immediately.""
+}"
+23,True,132,74,8.165414333343506,SUBSCRIPTION,SUBSCRIPTION,medium,low,negative,negative,Customer is requesting to unsubscribe from the newsletter due to receiving too many emails.,Unsubscribe the customer's email address from the newsletter mailing list immediately.,"{
+  ""category"": ""SUBSCRIPTION"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is requesting to unsubscribe from the newsletter due to receiving too many emails."",
+  ""suggested_action"": ""Unsubscribe the customer's email address from the newsletter mailing list immediately.""
+}"
+24,True,132,74,1.6383538246154785,SUBSCRIPTION,CONTACT,low,low,positive,positive,Customer is asking how to sign up for the newsletter and expresses appreciation for the deals.,Provide the customer with a link to the newsletter sign-up page.,"{
+  ""category"": ""CONTACT"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""positive"",
+  ""summary"": ""Customer is asking how to sign up for the newsletter and expresses appreciation for the deals."",
+  ""suggested_action"": ""Provide the customer with a link to the newsletter sign-up page.""
+}"
+25,True,131,66,1.37083101272583,FEEDBACK,FEEDBACK,low,low,positive,positive,Customer expressed satisfaction with the helpful chat agent yesterday.,Log the positive feedback for the agent and close the ticket.,"{
+  ""category"": ""FEEDBACK"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""positive"",
+  ""summary"": ""Customer expressed satisfaction with the helpful chat agent yesterday."",
+  ""suggested_action"": ""Log the positive feedback for the agent and close the ticket.""
+}"
+26,True,132,92,1.472325325012207,FEEDBACK,DELIVERY,medium,medium,negative,negative,Customer is complaining about the rude behavior of a delivery driver.,"Apologize to the customer for the driver's unprofessional behavior, document the incident against the driver's record, and offer a small goodwill gesture or follow-up reassurance.","{
+  ""category"": ""DELIVERY"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer is complaining about the rude behavior of a delivery driver."",
+  ""suggested_action"": ""Apologize to the customer for the driver's unprofessional behavior, document the incident against the driver's record, and offer a small goodwill gesture or follow-up reassurance.""
+}"
+27,True,130,75,1.4757530689239502,FEEDBACK,FEEDBACK,low,low,neutral,neutral,The customer is asking where they can leave a product review.,Provide the customer with the link or instructions on how to leave a review for their purchased product.,"{
+  ""category"": ""FEEDBACK"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""The customer is asking where they can leave a product review."",
+  ""suggested_action"": ""Provide the customer with the link or instructions on how to leave a review for their purchased product.""
+}"
+28,True,131,88,5.671646595001221,PAYMENT,PAYMENT,high,high,negative,negative,"Customer was charged from their bank, but the order status still shows as unpaid.","Verify the transaction in the payment gateway, manually update the order status if payment was received, or initiate a payment trace if funds are missing.","{
+  ""category"": ""PAYMENT"",
+  ""urgency"": ""high"",
+  ""sentiment"": ""negative"",
+  ""summary"": ""Customer was charged from their bank, but the order status still shows as unpaid."",
+  ""suggested_action"": ""Verify the transaction in the payment gateway, manually update the order status if payment was received, or initiate a payment trace if funds are missing.""
+}"
+29,True,134,95,1.576141119003296,ORDER,ORDER,medium,medium,positive,positive,A first-time customer is excited about their order and wants to know if they can change the item's colour.,"Check the fulfillment status of the order to see if it can be modified, and if so, assist the customer in changing the item colour.","{
+  ""category"": ""ORDER"",
+  ""urgency"": ""medium"",
+  ""sentiment"": ""positive"",
+  ""summary"": ""A first-time customer is excited about their order and wants to know if they can change the item's colour."",
+  ""suggested_action"": ""Check the fulfillment status of the order to see if it can be modified, and if so, assist the customer in changing the item colour.""
+}"
+30,True,135,82,9.973509550094604,REFUND,REFUND,low,low,neutral,neutral,The customer is inquiring about the processing time for refunds to appear on their card.,Inform the customer of the standard refund processing timeframe (usually 3-5 business days depending on the bank).,"{
+  ""category"": ""REFUND"",
+  ""urgency"": ""low"",
+  ""sentiment"": ""neutral"",
+  ""summary"": ""The customer is inquiring about the processing time for refunds to appear on their card."",
+  ""suggested_action"": ""Inform the customer of the standard refund processing timeframe (usually 3-5 business days depending on the bank).""
+}"

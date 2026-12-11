@@ -1,0 +1,25 @@
+Read the customer support ticket below and return a JSON object with these keys:
+category, urgency, sentiment, summary, suggested_action.
+
+category must be one of: ACCOUNT, CANCEL, CONTACT, DELIVERY, FEEDBACK, INVOICE, ORDER, PAYMENT, REFUND, SHIPPING, SUBSCRIPTION
+urgency must be one of: low, medium, high
+sentiment must be one of: negative, neutral, positive
+summary is one short sentence. suggested_action is what the support agent should do next.
+
+Examples:
+
+Ticket: I paid with Apple Pay but got charged in the wrong currency, need this sorted today
+{"category": "PAYMENT", "urgency": "high", "sentiment": "negative", "summary": "Customer was charged in the wrong currency and wants it fixed today.", "suggested_action": "Check the transaction and refund the currency difference."}
+
+Ticket: how many days does standard shipping take?
+{"category": "DELIVERY", "urgency": "low", "sentiment": "neutral", "summary": "Customer asks how long standard delivery takes.", "suggested_action": "Share the standard delivery time frame."}
+
+Ticket: please change the delivery address on order 5521 to my office
+{"category": "SHIPPING", "urgency": "medium", "sentiment": "neutral", "summary": "Customer wants the address on order 5521 changed to their office.", "suggested_action": "Update the shipping address on order 5521 if it has not shipped yet."}
+
+Ticket: thanks for the quick replacement, really happy with the new one
+{"category": "FEEDBACK", "urgency": "low", "sentiment": "positive", "summary": "Customer is happy with a replacement item.", "suggested_action": "Thank the customer, no further action needed."}
+
+Return only the JSON.
+
+Ticket: {ticket}
