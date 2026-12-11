@@ -1,0 +1,36 @@
+{
+  "question": "Find tickets about payment failures.",
+  "answer": "Here are the tickets related to payment failures found in the system:\n\n* **Ticket:** \"payment help\" (Category: PAYMENT, Similarity: 84.2%)\n* **Ticket:** \"help with payment\" (Category: PAYMENT, Similarity: 84.2%)\n* **Ticket:** \"assistance with payment\" (Category: PAYMENT, Similarity: 76.6%)",
+  "input_tokens": 461,
+  "output_tokens": 98,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "search_tickets",
+      "arguments": {
+        "query": "payment failures"
+      },
+      "result": [
+        {
+          "ticket": "payment help",
+          "category": "PAYMENT",
+          "similarity": 0.842
+        },
+        {
+          "ticket": "help with payment",
+          "category": "PAYMENT",
+          "similarity": 0.842
+        },
+        {
+          "ticket": "assistance with payment",
+          "category": "PAYMENT",
+          "similarity": 0.766
+        }
+      ]
+    },
+    {
+      "final_answer": "Here are the tickets related to payment failures found in the system:\n\n* **Ticket:** \"payment help\" (Category: PAYMENT, Similarity: 84.2%)\n* **Ticket:** \"help with payment\" (Category: PAYMENT, Similarity: 84.2%)\n* **Ticket:** \"assistance with payment\" (Category: PAYMENT, Similarity: 76.6%)"
+    }
+  ]
+}

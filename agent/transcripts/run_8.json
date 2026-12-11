@@ -1,0 +1,40 @@
+{
+  "question": "Show details for customer 7795-CFOCW.",
+  "answer": "Here are the details for customer **7795-CFOCW**:\n\n* **Gender:** Male\n* **Senior Citizen:** No\n* **Partner:** No\n* **Dependents:** No\n* **Tenure:** 45 months\n* **Phone Service:** No (No phone service for multiple lines)\n* **Internet Service:** DSL\n* **Online Security:** Yes\n* **Online Backup:** No\n* **Device Protection:** Yes\n* **Tech Support:** Yes\n* **Streaming TV:** No\n* **Streaming Movies:** No\n* **Contract:** One year\n* **Paperless Billing:** No\n* **Payment Method:** Bank transfer (automatic)\n* **Monthly Charges:** $42.30\n* **Total Charges:** $1,840.75",
+  "input_tokens": 557,
+  "output_tokens": 194,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "get_customer",
+      "arguments": {
+        "customer_id": "7795-CFOCW"
+      },
+      "result": {
+        "gender": "Male",
+        "SeniorCitizen": 0,
+        "Partner": "No",
+        "Dependents": "No",
+        "tenure": 45,
+        "PhoneService": "No",
+        "MultipleLines": "No phone service",
+        "InternetService": "DSL",
+        "OnlineSecurity": "Yes",
+        "OnlineBackup": "No",
+        "DeviceProtection": "Yes",
+        "TechSupport": "Yes",
+        "StreamingTV": "No",
+        "StreamingMovies": "No",
+        "Contract": "One year",
+        "PaperlessBilling": "No",
+        "PaymentMethod": "Bank transfer (automatic)",
+        "MonthlyCharges": 42.3,
+        "TotalCharges": "1840.75"
+      }
+    },
+    {
+      "final_answer": "Here are the details for customer **7795-CFOCW**:\n\n* **Gender:** Male\n* **Senior Citizen:** No\n* **Partner:** No\n* **Dependents:** No\n* **Tenure:** 45 months\n* **Phone Service:** No (No phone service for multiple lines)\n* **Internet Service:** DSL\n* **Online Security:** Yes\n* **Online Backup:** No\n* **Device Protection:** Yes\n* **Tech Support:** Yes\n* **Streaming TV:** No\n* **Streaming Movies:** No\n* **Contract:** One year\n* **Paperless Billing:** No\n* **Payment Method:** Bank transfer (automatic)\n* **Monthly Charges:** $42.30\n* **Total Charges:** $1,840.75"
+    }
+  ]
+}

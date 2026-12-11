@@ -1,0 +1,40 @@
+{
+  "question": "Find customer 7590-VHVEG and show their details.",
+  "answer": "Here are the details for customer **7590-VHVEG**:\n\n- **Gender:** Female\n- **Senior Citizen:** No\n- **Partner:** Yes\n- **Dependents:** No\n- **Tenure:** 1 month\n- **Phone Service:** No\n- **Multiple Lines:** No phone service\n- **Internet Service:** DSL\n- **Online Security:** No\n- **Online Backup:** Yes\n- **Device Protection:** No\n- **Tech Support:** No\n- **Streaming TV:** No\n- **Streaming Movies:** No\n- **Contract:** Month-to-month\n- **Paperless Billing:** Yes\n- **Payment Method:** Electronic check\n- **Monthly Charges:** $29.85\n- **Total Charges:** $29.85",
+  "input_tokens": 560,
+  "output_tokens": 191,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "get_customer",
+      "arguments": {
+        "customer_id": "7590-VHVEG"
+      },
+      "result": {
+        "gender": "Female",
+        "SeniorCitizen": 0,
+        "Partner": "Yes",
+        "Dependents": "No",
+        "tenure": 1,
+        "PhoneService": "No",
+        "MultipleLines": "No phone service",
+        "InternetService": "DSL",
+        "OnlineSecurity": "No",
+        "OnlineBackup": "Yes",
+        "DeviceProtection": "No",
+        "TechSupport": "No",
+        "StreamingTV": "No",
+        "StreamingMovies": "No",
+        "Contract": "Month-to-month",
+        "PaperlessBilling": "Yes",
+        "PaymentMethod": "Electronic check",
+        "MonthlyCharges": 29.85,
+        "TotalCharges": "29.85"
+      }
+    },
+    {
+      "final_answer": "Here are the details for customer **7590-VHVEG**:\n\n- **Gender:** Female\n- **Senior Citizen:** No\n- **Partner:** Yes\n- **Dependents:** No\n- **Tenure:** 1 month\n- **Phone Service:** No\n- **Multiple Lines:** No phone service\n- **Internet Service:** DSL\n- **Online Security:** No\n- **Online Backup:** Yes\n- **Device Protection:** No\n- **Tech Support:** No\n- **Streaming TV:** No\n- **Streaming Movies:** No\n- **Contract:** Month-to-month\n- **Paperless Billing:** Yes\n- **Payment Method:** Electronic check\n- **Monthly Charges:** $29.85\n- **Total Charges:** $29.85"
+    }
+  ]
+}

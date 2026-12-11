@@ -1,0 +1,80 @@
+2026-12-10 19:21:52,180 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-10 19:21:52,584 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-10 19:21:52,587 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-10 19:21:52,794 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/430d1a89bd93bd1fa23c16f29dd53e73f0087443/README.md?%2Fdatasets%2Fbitext%2FBitext-customer-support-llm-chatbot-training-dataset%2Fresolve%2Fmain%2FREADME.md=&etag=%22ef9556387c1ff64f9fd983163541c1adfce9ece1%22 "HTTP/1.1 200 OK"
+2026-12-10 19:21:53,407 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/Bitext-customer-support-llm-chatbot-training-dataset.py "HTTP/1.1 404 Not Found"
+2026-12-10 19:21:54,221 INFO HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/bitext/Bitext-customer-support-llm-chatbot-training-dataset.py "HTTP/1.1 404 Not Found"
+2026-12-10 19:21:54,860 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/revision/430d1a89bd93bd1fa23c16f29dd53e73f0087443 "HTTP/1.1 200 OK"
+2026-12-10 19:21:55,197 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-10 19:21:56,076 INFO HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=bitext/Bitext-customer-support-llm-chatbot-training-dataset "HTTP/1.1 200 OK"
+2026-12-10 19:21:56,419 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/tree/430d1a89bd93bd1fa23c16f29dd53e73f0087443/data?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-10 19:21:56,752 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/tree/430d1a89bd93bd1fa23c16f29dd53e73f0087443?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-10 19:21:57,431 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-10 19:22:09,122 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:09,195 INFO Step 1: calling get_customer
+2026-12-10 19:22:12,514 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:12,595 INFO Finished. Input tokens=560 Output tokens=191 Cost estimate=$0.000000
+2026-12-10 19:22:13,524 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:13,554 INFO Step 1: calling get_customer
+2026-12-10 19:22:15,078 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:15,128 INFO Step 2: calling predict_churn
+2026-12-10 19:22:19,758 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:19,788 INFO Step 3: calling predict_churn
+2026-12-10 19:22:26,702 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:26,810 INFO Finished. Input tokens=1889 Output tokens=419 Cost estimate=$0.000000
+2026-12-10 19:22:27,706 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:27,741 INFO Step 1: calling get_customer
+2026-12-10 19:22:29,761 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:29,762 INFO Step 2: calling predict_churn
+2026-12-10 19:22:30,778 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:30,792 INFO Finished. Input tokens=1115 Output tokens=314 Cost estimate=$0.000000
+2026-12-10 19:22:32,008 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:32,010 INFO Step 1: calling search_tickets
+2026-12-10 19:22:35,592 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:35,595 INFO Finished. Input tokens=476 Output tokens=59 Cost estimate=$0.000000
+2026-12-10 19:22:40,818 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:40,821 INFO Step 1: calling search_tickets
+2026-12-10 19:22:41,840 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:41,843 INFO Finished. Input tokens=483 Output tokens=107 Cost estimate=$0.000000
+2026-12-10 19:22:42,764 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:42,765 INFO Step 1: calling get_customer
+2026-12-10 19:22:43,990 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:43,993 INFO Step 2: calling predict_churn
+2026-12-10 19:22:44,243 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 19:22:44,268 INFO Retrying request in 0.495190 seconds (retry 1 of 2)
+2026-12-10 19:22:46,958 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:46,961 INFO Finished. Input tokens=1121 Output tokens=377 Cost estimate=$0.000000
+2026-12-10 19:22:49,317 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:49,319 INFO Step 1: calling search_tickets
+2026-12-10 19:22:50,338 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:22:50,341 INFO Finished. Input tokens=461 Output tokens=98 Cost estimate=$0.000000
+2026-12-10 19:22:50,548 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 19:22:50,553 INFO Retrying request in 0.436750 seconds (retry 1 of 2)
+2026-12-10 19:22:51,165 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 19:22:51,168 INFO Retrying request in 0.848844 seconds (retry 2 of 2)
+2026-12-10 19:22:52,180 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 19:28:02,454 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-10 19:28:02,458 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-10 19:28:02,656 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/430d1a89bd93bd1fa23c16f29dd53e73f0087443/README.md?%2Fdatasets%2Fbitext%2FBitext-customer-support-llm-chatbot-training-dataset%2Fresolve%2Fmain%2FREADME.md=&etag=%22ef9556387c1ff64f9fd983163541c1adfce9ece1%22 "HTTP/1.1 200 OK"
+2026-12-10 19:28:03,066 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/Bitext-customer-support-llm-chatbot-training-dataset.py "HTTP/1.1 404 Not Found"
+2026-12-10 19:28:04,092 INFO HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/bitext/Bitext-customer-support-llm-chatbot-training-dataset.py "HTTP/1.1 404 Not Found"
+2026-12-10 19:28:04,502 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/revision/430d1a89bd93bd1fa23c16f29dd53e73f0087443 "HTTP/1.1 200 OK"
+2026-12-10 19:28:04,855 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-10 19:28:06,243 INFO HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=bitext/Bitext-customer-support-llm-chatbot-training-dataset "HTTP/1.1 200 OK"
+2026-12-10 19:28:06,653 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/tree/430d1a89bd93bd1fa23c16f29dd53e73f0087443/data?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-10 19:28:07,062 INFO HTTP Request: GET https://huggingface.co/api/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/tree/430d1a89bd93bd1fa23c16f29dd53e73f0087443?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-10 19:28:07,573 INFO HTTP Request: HEAD https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset/resolve/430d1a89bd93bd1fa23c16f29dd53e73f0087443/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-10 19:28:10,133 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:10,149 INFO Step 1: calling get_customer
+2026-12-10 19:28:12,487 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:12,489 INFO Finished. Input tokens=557 Output tokens=194 Cost estimate=$0.000000
+2026-12-10 19:28:28,566 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:28,568 INFO Step 1: calling get_customer
+2026-12-10 19:28:29,792 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:29,794 INFO Step 2: calling predict_churn
+2026-12-10 19:28:32,154 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:32,156 INFO Finished. Input tokens=1116 Output tokens=393 Cost estimate=$0.000000
+2026-12-10 19:28:48,687 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:48,689 INFO Step 1: calling search_tickets
+2026-12-10 19:28:49,706 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-12-10 19:28:49,754 INFO Finished. Input tokens=467 Output tokens=105 Cost estimate=$0.000000
