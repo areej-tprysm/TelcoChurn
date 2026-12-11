@@ -1,0 +1,36 @@
+{
+  "question": "Find similar tickets about poor customer support.",
+  "answer": "Here are the tickets most similar to \"poor customer support\":\n\n1. **\"call customer support\"** (Category: CONTACT, Similarity: 1.0)\n2. **\"help to call customer support\"** (Category: CONTACT, Similarity: 0.937)\n3. **\"help me to call customer support\"** (Category: CONTACT, Similarity: 0.937)",
+  "input_tokens": 467,
+  "output_tokens": 105,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "search_tickets",
+      "arguments": {
+        "query": "poor customer support"
+      },
+      "result": [
+        {
+          "ticket": "call customer support",
+          "category": "CONTACT",
+          "similarity": 1.0
+        },
+        {
+          "ticket": "help to call customer support",
+          "category": "CONTACT",
+          "similarity": 0.937
+        },
+        {
+          "ticket": "help me to call customer support",
+          "category": "CONTACT",
+          "similarity": 0.937
+        }
+      ]
+    },
+    {
+      "final_answer": "Here are the tickets most similar to \"poor customer support\":\n\n1. **\"call customer support\"** (Category: CONTACT, Similarity: 1.0)\n2. **\"help to call customer support\"** (Category: CONTACT, Similarity: 0.937)\n3. **\"help me to call customer support\"** (Category: CONTACT, Similarity: 0.937)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "question": "Get customer 3668-QPYBK and explain their churn risk.",
+  "answer": "Customer 3668-QPYBK (Male, tenure: 2 months) has a churn probability of **30%**.\n\n**Customer Details:**\n* **Contract:** Month-to-month\n* **Tenure:** 2 months\n* **Monthly Charges:** $53.85\n* **Total Charges:** $108.15\n* **Internet Service:** DSL\n* **Payment Method:** Mailed check\n* **Add-ons:** Has Online Security and Online Backup, but lacks Tech Support, Device Protection, Streaming TV, and Streaming Movies.\n* **Other:** No partner, no dependents, uses paperless billing.\n\n**Churn Risk Explanation:**\nWhile their monthly charges are relatively low and they have some security and backup features, their short tenure (2 months) and month-to-month contract are key risk factors. Month-to-month contracts generally have higher churn rates because customers can leave easily without penalty.",
+  "input_tokens": 1121,
+  "output_tokens": 377,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "get_customer",
+      "arguments": {
+        "customer_id": "3668-QPYBK"
+      },
+      "result": {
+        "gender": "Male",
+        "SeniorCitizen": 0,
+        "Partner": "No",
+        "Dependents": "No",
+        "tenure": 2,
+        "PhoneService": "Yes",
+        "MultipleLines": "No",
+        "InternetService": "DSL",
+        "OnlineSecurity": "Yes",
+        "OnlineBackup": "Yes",
+        "DeviceProtection": "No",
+        "TechSupport": "No",
+        "StreamingTV": "No",
+        "StreamingMovies": "No",
+        "Contract": "Month-to-month",
+        "PaperlessBilling": "Yes",
+        "PaymentMethod": "Mailed check",
+        "MonthlyCharges": 53.85,
+        "TotalCharges": "108.15"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "predict_churn",
+      "arguments": {
+        "customer": {
+          "gender": "Male",
+          "OnlineSecurity": "Yes",
+          "Partner": "No",
+          "OnlineBackup": "Yes",
+          "PaperlessBilling": "Yes",
+          "StreamingTV": "No",
+          "tenure": 2,
+          "TotalCharges": "108.15",
+          "DeviceProtection": "No",
+          "InternetService": "DSL",
+          "StreamingMovies": "No",
+          "SeniorCitizen": 0,
+          "PhoneService": "Yes",
+          "MonthlyCharges": 53.85,
+          "TechSupport": "No",
+          "Contract": "Month-to-month",
+          "PaymentMethod": "Mailed check",
+          "Dependents": "No",
+          "MultipleLines": "No"
+        }
+      },
+      "result": {
+        "predictions": [
+          {
+            "churn_probability": 0.3,
+            "predicted_churn": 1
+          }
+        ]
+      }
+    },
+    {
+      "final_answer": "Customer 3668-QPYBK (Male, tenure: 2 months) has a churn probability of **30%**.\n\n**Customer Details:**\n* **Contract:** Month-to-month\n* **Tenure:** 2 months\n* **Monthly Charges:** $53.85\n* **Total Charges:** $108.15\n* **Internet Service:** DSL\n* **Payment Method:** Mailed check\n* **Add-ons:** Has Online Security and Online Backup, but lacks Tech Support, Device Protection, Streaming TV, and Streaming Movies.\n* **Other:** No partner, no dependents, uses paperless billing.\n\n**Churn Risk Explanation:**\nWhile their monthly charges are relatively low and they have some security and backup features, their short tenure (2 months) and month-to-month contract are key risk factors. Month-to-month contracts generally have higher churn rates because customers can leave easily without penalty."
+    }
+  ]
+}

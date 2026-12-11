@@ -1,0 +1,36 @@
+{
+  "question": "Find tickets about customers having internet problems.",
+  "answer": "I searched for tickets related to \"internet problems,\" but the closest matches found were about payment problems. Would you like me to try a different search query, such as \"connection issues\" or \"broadband\"?",
+  "input_tokens": 476,
+  "output_tokens": 59,
+  "estimated_cost_usd": 0.0,
+  "transcript": [
+    {
+      "step": 1,
+      "tool": "search_tickets",
+      "arguments": {
+        "query": "internet problems"
+      },
+      "result": [
+        {
+          "ticket": "where can I inform of problems with payment?",
+          "category": "PAYMENT",
+          "similarity": 0.626
+        },
+        {
+          "ticket": "where do i inform of payment problems",
+          "category": "PAYMENT",
+          "similarity": 0.626
+        },
+        {
+          "ticket": "inform of payment problems",
+          "category": "PAYMENT",
+          "similarity": 0.626
+        }
+      ]
+    },
+    {
+      "final_answer": "I searched for tickets related to \"internet problems,\" but the closest matches found were about payment problems. Would you like me to try a different search query, such as \"connection issues\" or \"broadband\"?"
+    }
+  ]
+}
