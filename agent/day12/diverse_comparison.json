@@ -1,8 +1,23 @@
 {
   "sample_size": 50,
   "random_state": 42,
-  "baseline_tokens": 66432,
-  "optimized_tokens": 49583,
-  "baseline_cached_tokens": 5844,
-  "optimized_cached_tokens": 0
+  "batch_size": 2,
+  "total_batches": 25,
+  "baseline_tokens": 82172,
+  "optimized_tokens": 3204,
+  "tokens_saved": 78968,
+  "saving_percent": 96.1,
+  "baseline_input_tokens": 78451,
+  "baseline_output_tokens": 3721,
+  "optimized_input_tokens": 2694,
+  "optimized_output_tokens": 510,
+  "baseline_cached_tokens": 9821,
+  "optimized_cached_tokens": 0,
+  "baseline_cost_usd": null,
+  "optimized_cost_usd": null,
+  "baseline_category_accuracy": 0.96,
+  "optimized_category_accuracy": 0.9,
+  "baseline_intent_accuracy": 0.96,
+  "optimized_intent_accuracy": 0.88,
+  "optimized_compaction_calls": 5
 }

@@ -3,10 +3,12 @@
   "model": "gemini-3.5-flash-lite",
   "tickets_reviewed": 50,
   "batches_completed": 25,
-  "input_tokens": 63907,
-  "output_tokens": 2525,
-  "total_tokens": 66432,
-  "cached_tokens": 5844,
+  "input_tokens": 78451,
+  "output_tokens": 3721,
+  "total_tokens": 82172,
+  "cached_tokens": 9821,
+  "compaction_calls": 0,
+  "compaction_events": [],
   "turns": [
     {
       "batch": 1,
@@ -14,10 +16,12 @@
         9329,
         4160
       ],
-      "input_tokens": 141,
-      "output_tokens": 87,
-      "cached_tokens": null,
-      "seconds": 1.48
+      "input_tokens": 473,
+      "output_tokens": 122,
+      "cached_tokens": 0,
+      "seconds": 2.09,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 2,
@@ -25,10 +29,12 @@
         18500,
         8840
       ],
-      "input_tokens": 322,
-      "output_tokens": 88,
-      "cached_tokens": null,
-      "seconds": 0.63
+      "input_tokens": 658,
+      "output_tokens": 120,
+      "cached_tokens": 0,
+      "seconds": 1.01,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 3,
@@ -36,10 +42,12 @@
         5098,
         17250
       ],
-      "input_tokens": 503,
-      "output_tokens": 80,
-      "cached_tokens": null,
-      "seconds": 0.84
+      "input_tokens": 839,
+      "output_tokens": 121,
+      "cached_tokens": 0,
+      "seconds": 1.12,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 4,
@@ -47,10 +55,12 @@
         3589,
         9043
       ],
-      "input_tokens": 681,
-      "output_tokens": 95,
-      "cached_tokens": null,
-      "seconds": 0.9
+      "input_tokens": 1025,
+      "output_tokens": 132,
+      "cached_tokens": 0,
+      "seconds": 9.29,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 5,
@@ -58,10 +68,12 @@
         15800,
         4384
       ],
-      "input_tokens": 882,
-      "output_tokens": 86,
-      "cached_tokens": null,
-      "seconds": 0.89
+      "input_tokens": 1232,
+      "output_tokens": 144,
+      "cached_tokens": 0,
+      "seconds": 1.19,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 6,
@@ -69,10 +81,12 @@
         11150,
         6417
       ],
-      "input_tokens": 1065,
-      "output_tokens": 86,
-      "cached_tokens": null,
-      "seconds": 0.74
+      "input_tokens": 1442,
+      "output_tokens": 154,
+      "cached_tokens": 0,
+      "seconds": 7.03,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 7,
@@ -80,10 +94,12 @@
         4186,
         7301
       ],
-      "input_tokens": 1246,
-      "output_tokens": 94,
-      "cached_tokens": null,
-      "seconds": 0.97
+      "input_tokens": 1661,
+      "output_tokens": 141,
+      "cached_tokens": 0,
+      "seconds": 11.44,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 8,
@@ -91,10 +107,12 @@
         8267,
         3798
       ],
-      "input_tokens": 1436,
-      "output_tokens": 98,
-      "cached_tokens": null,
-      "seconds": 0.96
+      "input_tokens": 1865,
+      "output_tokens": 138,
+      "cached_tokens": 0,
+      "seconds": 1.95,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 9,
@@ -102,10 +120,12 @@
         17355,
         21099
       ],
-      "input_tokens": 1630,
-      "output_tokens": 85,
-      "cached_tokens": null,
-      "seconds": 0.77
+      "input_tokens": 2071,
+      "output_tokens": 136,
+      "cached_tokens": 0,
+      "seconds": 0.91,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 10,
@@ -113,10 +133,12 @@
         15331,
         15938
       ],
-      "input_tokens": 1804,
-      "output_tokens": 100,
-      "cached_tokens": null,
-      "seconds": 1.07
+      "input_tokens": 2265,
+      "output_tokens": 145,
+      "cached_tokens": 0,
+      "seconds": 1.54,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 11,
@@ -124,10 +146,12 @@
         24134,
         17795
       ],
-      "input_tokens": 2001,
-      "output_tokens": 91,
-      "cached_tokens": null,
-      "seconds": 0.74
+      "input_tokens": 2478,
+      "output_tokens": 139,
+      "cached_tokens": 0,
+      "seconds": 2.15,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 12,
@@ -135,10 +159,12 @@
         11057,
         17246
       ],
-      "input_tokens": 2192,
-      "output_tokens": 99,
-      "cached_tokens": null,
-      "seconds": 1.5
+      "input_tokens": 2688,
+      "output_tokens": 135,
+      "cached_tokens": 0,
+      "seconds": 1.12,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 13,
@@ -146,10 +172,12 @@
         8623,
         8373
       ],
-      "input_tokens": 2388,
-      "output_tokens": 65,
-      "cached_tokens": null,
-      "seconds": 0.97
+      "input_tokens": 2888,
+      "output_tokens": 136,
+      "cached_tokens": 0,
+      "seconds": 5.71,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 14,
@@ -157,10 +185,12 @@
         3282,
         13488
       ],
-      "input_tokens": 2549,
-      "output_tokens": 88,
-      "cached_tokens": null,
-      "seconds": 0.87
+      "input_tokens": 3088,
+      "output_tokens": 135,
+      "cached_tokens": 0,
+      "seconds": 6.54,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 15,
@@ -168,10 +198,12 @@
         23074,
         3256
       ],
-      "input_tokens": 2736,
-      "output_tokens": 95,
-      "cached_tokens": null,
-      "seconds": 1.06
+      "input_tokens": 3287,
+      "output_tokens": 143,
+      "cached_tokens": 0,
+      "seconds": 5.88,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 16,
@@ -179,10 +211,12 @@
         8960,
         14733
       ],
-      "input_tokens": 2919,
-      "output_tokens": 92,
-      "cached_tokens": null,
-      "seconds": 0.97
+      "input_tokens": 3488,
+      "output_tokens": 138,
+      "cached_tokens": 0,
+      "seconds": 6.1,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 17,
@@ -190,10 +224,12 @@
         26448,
         15719
       ],
-      "input_tokens": 3118,
-      "output_tokens": 104,
-      "cached_tokens": null,
-      "seconds": 2.2
+      "input_tokens": 3703,
+      "output_tokens": 140,
+      "cached_tokens": 0,
+      "seconds": 2.88,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 18,
@@ -201,10 +237,12 @@
         474,
         9423
       ],
-      "input_tokens": 3313,
-      "output_tokens": 67,
-      "cached_tokens": null,
-      "seconds": 64.05
+      "input_tokens": 3905,
+      "output_tokens": 140,
+      "cached_tokens": 0,
+      "seconds": 1.69,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 19,
@@ -212,10 +250,12 @@
         1901,
         17542
       ],
-      "input_tokens": 3468,
-      "output_tokens": 60,
-      "cached_tokens": null,
-      "seconds": 1.37
+      "input_tokens": 4104,
+      "output_tokens": 147,
+      "cached_tokens": 0,
+      "seconds": 9.3,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 20,
@@ -223,10 +263,12 @@
         8184,
         8980
       ],
-      "input_tokens": 3620,
-      "output_tokens": 69,
-      "cached_tokens": null,
-      "seconds": 0.97
+      "input_tokens": 4311,
+      "output_tokens": 149,
+      "cached_tokens": 1963,
+      "seconds": 9.87,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 21,
@@ -234,10 +276,12 @@
         6151,
         23713
       ],
-      "input_tokens": 3782,
-      "output_tokens": 73,
-      "cached_tokens": null,
-      "seconds": 0.86
+      "input_tokens": 4517,
+      "output_tokens": 154,
+      "cached_tokens": 0,
+      "seconds": 8.4,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 22,
@@ -245,10 +289,12 @@
         15598,
         13729
       ],
-      "input_tokens": 3957,
-      "output_tokens": 76,
-      "cached_tokens": null,
-      "seconds": 1.07
+      "input_tokens": 4742,
+      "output_tokens": 147,
+      "cached_tokens": 1964,
+      "seconds": 8.29,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 23,
@@ -256,10 +302,12 @@
         18472,
         8922
       ],
-      "input_tokens": 4125,
-      "output_tokens": 72,
-      "cached_tokens": 1948,
-      "seconds": 1.28
+      "input_tokens": 4950,
+      "output_tokens": 146,
+      "cached_tokens": 1964,
+      "seconds": 4.1,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 24,
@@ -267,10 +315,12 @@
         10545,
         15218
       ],
-      "input_tokens": 4295,
-      "output_tokens": 81,
-      "cached_tokens": 1948,
-      "seconds": 1.27
+      "input_tokens": 5163,
+      "output_tokens": 149,
+      "cached_tokens": 1965,
+      "seconds": 4.6,
+      "predictions_returned": 2,
+      "parse_error": null
     },
     {
       "batch": 25,
@@ -278,12 +328,280 @@
         13933,
         9250
       ],
-      "input_tokens": 4462,
-      "output_tokens": 69,
-      "cached_tokens": 1948,
-      "seconds": 1.42
+      "input_tokens": 5368,
+      "output_tokens": 146,
+      "cached_tokens": 1965,
+      "seconds": 4.19,
+      "predictions_returned": 2,
+      "parse_error": null
     }
   ],
-  "final_answer": "### Final Support Analysis Report\n\n* **Categories:** CONTACT, INVOICE, PAYMENT, SUBSCRIPTION, CANCEL, REFUND, ACCOUNT, FEEDBACK, DELIVERY, SHIPPING, ORDER\n* **Intents:** \n  * `contact_human_agent`, `contact_customer_service`\n  * `check_invoice`, `get_invoice`\n  * `payment_issue`, `check_payment_methods`\n  * `newsletter_subscription`\n  * `check_cancellation_fee`, `cancel_order`\n  * `check_refund_policy`, `get_refund`, `track_refund`\n  * `delete_account`, `registration_problems`, `switch_account`, `edit_account`, `create_account`\n  * `complaint`\n  * `delivery_period`, `set_up_shipping_address`\n  * `change_order`\n\n* **Recurring Issues:**\n  * **Contact & Accessibility:** Persistent difficulty reaching a human/live agent or customer service representative, and frequent requests for toll-free numbers, support operating hours, and contact channels.\n  * **Invoice & Billing Management:** Trouble locating, viewing, or downloading specific bills and invoices (including those associated with specific person names or invoice numbers).\n  * **Account Management:** Challenges with creating, deleting, editing, switching, or reporting registration/setup problems across various account tiers and categories (e.g., platinum and pro accounts).\n  * **Subscription & Newsletter:** Difficulty subscribing, checking subscription status, or unsubscribing from company newsletters.\n  * **Cancellations & Fees:** Uncertainty or difficulty in finding cancellation charges, early termination penalties, and withdrawal fees.\n  * **Payments & Refunds:** Inability to process payments, report payment system errors, understand refund/reimbursement policies, or track the processing status of monetary refunds.\n  * **Orders & Shipping:** Inability to edit or cancel active orders, check delivery timeframes, and troubleshoot issues setting up or updating shipping addresses.",
+  "predictions": [
+    {
+      "ticket_id": 9329,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 4160,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 18500,
+      "category": "PAYMENT",
+      "intent": "payment_issue"
+    },
+    {
+      "ticket_id": 8840,
+      "category": "CONTACT",
+      "intent": "contact_customer_service"
+    },
+    {
+      "ticket_id": 5098,
+      "category": "PAYMENT",
+      "intent": "check_payment_methods"
+    },
+    {
+      "ticket_id": 17250,
+      "category": "SUBSCRIPTION",
+      "intent": "newsletter_subscription"
+    },
+    {
+      "ticket_id": 3589,
+      "category": "CANCEL",
+      "intent": "check_cancellation_fee"
+    },
+    {
+      "ticket_id": 9043,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 15800,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 4384,
+      "category": "INVOICE",
+      "intent": "check_invoice"
+    },
+    {
+      "ticket_id": 11150,
+      "category": "ACCOUNT",
+      "intent": "delete_account"
+    },
+    {
+      "ticket_id": 6417,
+      "category": "REFUND",
+      "intent": "check_refund_policy"
+    },
+    {
+      "ticket_id": 4186,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 7301,
+      "category": "FEEDBACK",
+      "intent": "complaint"
+    },
+    {
+      "ticket_id": 8267,
+      "category": "CONTACT",
+      "intent": "contact_customer_service"
+    },
+    {
+      "ticket_id": 3798,
+      "category": "CANCEL",
+      "intent": "check_cancellation_fee"
+    },
+    {
+      "ticket_id": 17355,
+      "category": "SUBSCRIPTION",
+      "intent": "newsletter_subscription"
+    },
+    {
+      "ticket_id": 21099,
+      "category": "ACCOUNT",
+      "intent": "registration_problems"
+    },
+    {
+      "ticket_id": 15331,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 15938,
+      "category": "REFUND",
+      "intent": "get_refund"
+    },
+    {
+      "ticket_id": 24134,
+      "category": "ACCOUNT",
+      "intent": "switch_account"
+    },
+    {
+      "ticket_id": 17795,
+      "category": "SUBSCRIPTION",
+      "intent": "newsletter_subscription"
+    },
+    {
+      "ticket_id": 11057,
+      "category": "ACCOUNT",
+      "intent": "delete_account"
+    },
+    {
+      "ticket_id": 17246,
+      "category": "SUBSCRIPTION",
+      "intent": "newsletter_subscription"
+    },
+    {
+      "ticket_id": 8623,
+      "category": "CONTACT",
+      "intent": "contact_customer_service"
+    },
+    {
+      "ticket_id": 8373,
+      "category": "CONTACT",
+      "intent": "contact_customer_service"
+    },
+    {
+      "ticket_id": 3282,
+      "category": "CANCEL",
+      "intent": "check_cancellation_fee"
+    },
+    {
+      "ticket_id": 13488,
+      "category": "SHIPPING",
+      "intent": "delivery_period"
+    },
+    {
+      "ticket_id": 23074,
+      "category": "SHIPPING",
+      "intent": "set_up_shipping_address"
+    },
+    {
+      "ticket_id": 3256,
+      "category": "CANCEL",
+      "intent": "check_cancellation_fee"
+    },
+    {
+      "ticket_id": 8960,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 14733,
+      "category": "ACCOUNT",
+      "intent": "edit_account"
+    },
+    {
+      "ticket_id": 26448,
+      "category": "REFUND",
+      "intent": "track_refund"
+    },
+    {
+      "ticket_id": 15719,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 474,
+      "category": "CANCEL",
+      "intent": "cancel_order"
+    },
+    {
+      "ticket_id": 9423,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 1901,
+      "category": "ORDER",
+      "intent": "change_order"
+    },
+    {
+      "ticket_id": 17542,
+      "category": "SUBSCRIPTION",
+      "intent": "newsletter_subscription"
+    },
+    {
+      "ticket_id": 8184,
+      "category": "CONTACT",
+      "intent": "contact_customer_service"
+    },
+    {
+      "ticket_id": 8980,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 6151,
+      "category": "REFUND",
+      "intent": "check_refund_policy"
+    },
+    {
+      "ticket_id": 23713,
+      "category": "SHIPPING",
+      "intent": "set_up_shipping_address"
+    },
+    {
+      "ticket_id": 15598,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 13729,
+      "category": "DELIVERY",
+      "intent": "delivery_period"
+    },
+    {
+      "ticket_id": 18472,
+      "category": "PAYMENT",
+      "intent": "payment_issue"
+    },
+    {
+      "ticket_id": 8922,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    },
+    {
+      "ticket_id": 10545,
+      "category": "ACCOUNT",
+      "intent": "create_account"
+    },
+    {
+      "ticket_id": 15218,
+      "category": "INVOICE",
+      "intent": "get_invoice"
+    },
+    {
+      "ticket_id": 13933,
+      "category": "ACCOUNT",
+      "intent": "edit_account"
+    },
+    {
+      "ticket_id": 9250,
+      "category": "CONTACT",
+      "intent": "contact_human_agent"
+    }
+  ],
+  "final_report_usage": {
+    "input_tokens": 6240,
+    "output_tokens": 224,
+    "cached_tokens": 0
+  },
+  "final_answer": "Based on the ticket analysis findings from the provided evidence, here is the summary report of the recurring customer support issues and classifications:\n\n### Recurring Customer Issues\n1. **Difficulty contacting customer support or live human agents** (frequent requests for phone numbers, support hours, and speaking with a person/live agent).\n2. **Inquiries regarding billing documents and invoices** (locating, checking, and downloading bills or invoices).\n3. **Questions about delivery times, order status, and shipping addresses** (tracking orders, checking delivery periods, and setting up/modifying shipping addresses).\n4. **Account management and creation/editing** (issues with creating accounts, editing account details, deleting accounts, switching account types, and handling registration problems).\n5. **Payment and financial inquiries** (reporting payment issues, checking payment methods, and reviewing cancellation or withdrawal fees).\n6. **Refunds and cancellations** (checking refund policies, tracking refund statuses, requesting refunds, and cancelling orders or newsletter subscriptions).\n7. **Customer complaints and feedback** (filing consumer claims against the organization).",
+  "evaluation": {
+    "tickets_in_sample": 50,
+    "tickets_with_predictions": 50,
+    "missing_prediction_ticket_ids": [],
+    "category_correct": 48,
+    "category_accuracy": 0.96,
+    "intent_correct": 48,
+    "intent_accuracy": 0.96
+  },
   "estimated_cost_usd": null
 }
