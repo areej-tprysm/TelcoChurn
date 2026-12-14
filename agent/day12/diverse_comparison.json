@@ -1,0 +1,8 @@
+{
+  "sample_size": 50,
+  "random_state": 42,
+  "baseline_tokens": 66432,
+  "optimized_tokens": 49583,
+  "baseline_cached_tokens": 5844,
+  "optimized_cached_tokens": 0
+}

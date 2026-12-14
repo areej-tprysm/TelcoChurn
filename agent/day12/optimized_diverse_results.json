@@ -1,0 +1,289 @@
+{
+  "mode": "optimized",
+  "model": "gemini-3.5-flash-lite",
+  "tickets_reviewed": 50,
+  "batches_completed": 25,
+  "input_tokens": 45882,
+  "output_tokens": 3701,
+  "total_tokens": 49583,
+  "cached_tokens": 0,
+  "turns": [
+    {
+      "batch": 1,
+      "ticket_ids": [
+        9329,
+        4160
+      ],
+      "input_tokens": 145,
+      "output_tokens": 142,
+      "cached_tokens": null,
+      "seconds": 1.1
+    },
+    {
+      "batch": 2,
+      "ticket_ids": [
+        18500,
+        8840
+      ],
+      "input_tokens": 285,
+      "output_tokens": 129,
+      "cached_tokens": null,
+      "seconds": 0.82
+    },
+    {
+      "batch": 3,
+      "ticket_ids": [
+        5098,
+        17250
+      ],
+      "input_tokens": 414,
+      "output_tokens": 127,
+      "cached_tokens": null,
+      "seconds": 0.81
+    },
+    {
+      "batch": 4,
+      "ticket_ids": [
+        3589,
+        9043
+      ],
+      "input_tokens": 547,
+      "output_tokens": 132,
+      "cached_tokens": null,
+      "seconds": 0.81
+    },
+    {
+      "batch": 5,
+      "ticket_ids": [
+        15800,
+        4384
+      ],
+      "input_tokens": 688,
+      "output_tokens": 119,
+      "cached_tokens": null,
+      "seconds": 2.24
+    },
+    {
+      "batch": 6,
+      "ticket_ids": [
+        11150,
+        6417
+      ],
+      "input_tokens": 799,
+      "output_tokens": 134,
+      "cached_tokens": null,
+      "seconds": 0.92
+    },
+    {
+      "batch": 7,
+      "ticket_ids": [
+        4186,
+        7301
+      ],
+      "input_tokens": 932,
+      "output_tokens": 130,
+      "cached_tokens": null,
+      "seconds": 1.02
+    },
+    {
+      "batch": 8,
+      "ticket_ids": [
+        8267,
+        3798
+      ],
+      "input_tokens": 1064,
+      "output_tokens": 137,
+      "cached_tokens": null,
+      "seconds": 0.82
+    },
+    {
+      "batch": 9,
+      "ticket_ids": [
+        17355,
+        21099
+      ],
+      "input_tokens": 1202,
+      "output_tokens": 132,
+      "cached_tokens": null,
+      "seconds": 1.42
+    },
+    {
+      "batch": 10,
+      "ticket_ids": [
+        15331,
+        15938
+      ],
+      "input_tokens": 1328,
+      "output_tokens": 131,
+      "cached_tokens": null,
+      "seconds": 1.43
+    },
+    {
+      "batch": 11,
+      "ticket_ids": [
+        24134,
+        17795
+      ],
+      "input_tokens": 1468,
+      "output_tokens": 131,
+      "cached_tokens": null,
+      "seconds": 64.2
+    },
+    {
+      "batch": 12,
+      "ticket_ids": [
+        11057,
+        17246
+      ],
+      "input_tokens": 1603,
+      "output_tokens": 138,
+      "cached_tokens": null,
+      "seconds": 1.02
+    },
+    {
+      "batch": 13,
+      "ticket_ids": [
+        8623,
+        8373
+      ],
+      "input_tokens": 1739,
+      "output_tokens": 68,
+      "cached_tokens": null,
+      "seconds": 0.81
+    },
+    {
+      "batch": 14,
+      "ticket_ids": [
+        3282,
+        13488
+      ],
+      "input_tokens": 1807,
+      "output_tokens": 133,
+      "cached_tokens": null,
+      "seconds": 1.12
+    },
+    {
+      "batch": 15,
+      "ticket_ids": [
+        23074,
+        3256
+      ],
+      "input_tokens": 1944,
+      "output_tokens": 136,
+      "cached_tokens": null,
+      "seconds": 0.91
+    },
+    {
+      "batch": 16,
+      "ticket_ids": [
+        8960,
+        14733
+      ],
+      "input_tokens": 2070,
+      "output_tokens": 119,
+      "cached_tokens": null,
+      "seconds": 1.13
+    },
+    {
+      "batch": 17,
+      "ticket_ids": [
+        26448,
+        15719
+      ],
+      "input_tokens": 2209,
+      "output_tokens": 136,
+      "cached_tokens": null,
+      "seconds": 1.22
+    },
+    {
+      "batch": 18,
+      "ticket_ids": [
+        474,
+        9423
+      ],
+      "input_tokens": 2330,
+      "output_tokens": 139,
+      "cached_tokens": null,
+      "seconds": 1.22
+    },
+    {
+      "batch": 19,
+      "ticket_ids": [
+        1901,
+        17542
+      ],
+      "input_tokens": 2467,
+      "output_tokens": 135,
+      "cached_tokens": null,
+      "seconds": 1.02
+    },
+    {
+      "batch": 20,
+      "ticket_ids": [
+        8184,
+        8980
+      ],
+      "input_tokens": 2607,
+      "output_tokens": 114,
+      "cached_tokens": null,
+      "seconds": 0.92
+    },
+    {
+      "batch": 21,
+      "ticket_ids": [
+        6151,
+        23713
+      ],
+      "input_tokens": 2723,
+      "output_tokens": 138,
+      "cached_tokens": null,
+      "seconds": 1.23
+    },
+    {
+      "batch": 22,
+      "ticket_ids": [
+        15598,
+        13729
+      ],
+      "input_tokens": 2871,
+      "output_tokens": 118,
+      "cached_tokens": null,
+      "seconds": 0.9
+    },
+    {
+      "batch": 23,
+      "ticket_ids": [
+        18472,
+        8922
+      ],
+      "input_tokens": 2980,
+      "output_tokens": 127,
+      "cached_tokens": null,
+      "seconds": 1.04
+    },
+    {
+      "batch": 24,
+      "ticket_ids": [
+        10545,
+        15218
+      ],
+      "input_tokens": 3114,
+      "output_tokens": 146,
+      "cached_tokens": null,
+      "seconds": 1.22
+    },
+    {
+      "batch": 25,
+      "ticket_ids": [
+        13933,
+        9250
+      ],
+      "input_tokens": 3249,
+      "output_tokens": 143,
+      "cached_tokens": null,
+      "seconds": 1.43
+    }
+  ],
+  "final_answer": "Based on the provided customer support tickets, here is the summary of identified categories, intents, and recurring issues:\n\n### **Categories & Intents Summary**\n* **ACCOUNT:** `delete_account`, `registration_problems`, `switch_account`, `create_account`, `edit_account`\n* **CANCEL:** `check_cancellation_fee`\n* **CONTACT:** `contact_human_agent`, `contact_customer_service`\n* **DELIVERY:** `delivery_period`\n* **FEEDBACK:** `complaint`\n* **INVOICE:** `check_invoice`, `get_invoice`\n* **ORDER:** `cancel_order`, `change_order`\n* **PAYMENT:** `payment_issue`, `check_payment_methods`\n* **REFUND:** `check_refund_policy`, `get_refund`, `track_refund`\n* **SHIPPING:** `set_up_shipping_address`\n* **SUBSCRIPTION:** `newsletter_subscription`\n\n---\n\n### **Recurring Issues**\n1. **Difficulty Reaching Human Support / Customer Service:** Customers frequently struggle to bypass automated systems, find toll-free contact numbers, check operating hours, or connect directly with live agents and customer support representatives.\n2. **Billing and Invoice Access:** Customers experience ongoing difficulties downloading, retrieving, or locating specific invoices and bills (such as invoice #85632, #12588, and bills associated with `{{Person Name}}`).\n3. **Cancellation and Fee Inquiries:** Customers are unsure how to view, check, or understand cancellation, withdrawal, and early termination fees.\n4. **Newsletter Subscription Management:** Customers require assistance with both signing up for company newsletters and unsubscribing or opting out of them.\n5. **Account Management and Updates:** Customers need guidance regarding account closures/deletions, setting up new accounts, modifying profile details, and upgrading/switching account tiers.\n6. **Payment and Order Issues:** Customers report difficulties processing payments, modifying or cancelling existing orders, and setting up secondary delivery addresses.\n7. **Refund and Delivery Inquiries:** Customers require help understanding reimbursement guidelines, tracking the status of processed refunds, and determining item delivery timeframes.",
+  "estimated_cost_usd": null
+}
