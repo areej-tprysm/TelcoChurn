@@ -147,8 +147,39 @@ FUNCTIONS = {
     "search_tickets": search_tickets
 }
 
+# ---------------- TOOL-RESULT TRIMMING ----------------
+
+def trim_tool_result(name, result):
+    """
+    Reduce unnecessary tool output before sending it back to the LLM.
+    The original result is still saved in the transcript.
+    """
+
+    if name == "search_tickets" and isinstance(result, list):
+        trimmed = []
+
+        for ticket in result:
+            trimmed.append({
+                "ticket": str(ticket.get("ticket", ""))[:180],
+                "category": ticket.get("category"),
+                "similarity": ticket.get("similarity")
+            })
+
+        return trimmed
+
+    # Customer details must remain complete because predict_churn
+    # needs the original customer features.
+    # Prediction results are also preserved.
+    return result
+
+
+def get_result_size(result):
+    """Measure the serialized result size in characters."""
+    return len(json.dumps(result, default=str, ensure_ascii=False))
+
 
 # ---------------- AGENT LOOP ----------------
+
 
 def run_agent(question):
     messages = [
@@ -167,6 +198,10 @@ def run_agent(question):
     input_tokens = 0
     output_tokens = 0
     transcript = []
+
+    total_original_chars = 0
+    total_sent_chars = 0
+    total_tool_calls = 0
 
     for step in range(MAX_ITERATIONS):
         response = client.chat.completions.create(
@@ -204,17 +239,33 @@ def run_agent(question):
                 except Exception as error:
                     result = {"error": str(error)}
 
+            # Measure original result
+            raw_size = get_result_size(result)
+
+            # Trim result before sending it to the LLM
+            trimmed_result = trim_tool_result(name, result)
+            trimmed_size = get_result_size(trimmed_result)
+
+            total_original_chars += raw_size
+            total_sent_chars += trimmed_size
+            total_tool_calls += 1
+
+            # Preserve original result in transcript
             transcript.append({
                 "step": step + 1,
                 "tool": name,
                 "arguments": arguments,
-                "result": result
+                "result": result,
+                "original_result_chars": raw_size,
+                "sent_result_chars": trimmed_size,
+                "characters_saved": raw_size - trimmed_size
             })
 
+            # Send trimmed result to the model
             messages.append({
                 "role": "tool",
                 "tool_call_id": tool_call.id,
-                "content": json.dumps(result, default=str)
+                "content": json.dumps(trimmed_result, default=str)
             })
 
     else:
@@ -240,8 +291,17 @@ def run_agent(question):
         "input_tokens": input_tokens,
         "output_tokens": output_tokens,
         "estimated_cost_usd": round(cost, 6),
+        "tool_calls": total_tool_calls,
+        "original_tool_result_chars": total_original_chars,
+        "sent_tool_result_chars": total_sent_chars,
+        "tool_result_chars_saved": total_original_chars - total_sent_chars,
+        "tool_result_reduction_percent": round(
+            (total_original_chars - total_sent_chars)
+            / total_original_chars * 100, 2
+        ) if total_original_chars else 0,
         "transcript": transcript
     }
+
 
 
 # ---------------- TEN TEST QUESTIONS ----------------

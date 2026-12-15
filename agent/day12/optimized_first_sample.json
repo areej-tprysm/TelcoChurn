@@ -1,0 +1,77 @@
+{
+  "mode": "optimized",
+  "model": "gemini-3.5-flash-lite",
+  "tickets_reviewed": 50,
+  "total_batches_completed": 25,
+  "resumed_from_batch": 21,
+  "completed_batches_this_run": 5,
+  "input_tokens_this_run": 17969,
+  "output_tokens_this_run": 875,
+  "total_tokens_this_run": 18844,
+  "cached_tokens_this_run": 0,
+  "previous_20_batch_token_usage": "Not saved",
+  "turns_this_run": [
+    {
+      "batch": 21,
+      "ticket_ids": [
+        40,
+        41
+      ],
+      "input_tokens": 2681,
+      "output_tokens": 133,
+      "total_tokens": 2814,
+      "cached_tokens": null,
+      "seconds": 4.797
+    },
+    {
+      "batch": 22,
+      "ticket_ids": [
+        42,
+        43
+      ],
+      "input_tokens": 2812,
+      "output_tokens": 133,
+      "total_tokens": 2945,
+      "cached_tokens": null,
+      "seconds": 1.406
+    },
+    {
+      "batch": 23,
+      "ticket_ids": [
+        44,
+        45
+      ],
+      "input_tokens": 2946,
+      "output_tokens": 134,
+      "total_tokens": 3080,
+      "cached_tokens": null,
+      "seconds": 9.314
+    },
+    {
+      "batch": 24,
+      "ticket_ids": [
+        46,
+        47
+      ],
+      "input_tokens": 3081,
+      "output_tokens": 131,
+      "total_tokens": 3212,
+      "cached_tokens": null,
+      "seconds": 1.325
+    },
+    {
+      "batch": 25,
+      "ticket_ids": [
+        48,
+        49
+      ],
+      "input_tokens": 3211,
+      "output_tokens": 132,
+      "total_tokens": 3343,
+      "cached_tokens": null,
+      "seconds": 1.235
+    }
+  ],
+  "final_answer": "# Final Customer Support Analysis Report\n\n### Overview\n* **Total Support Examples Reviewed:** 50\n* **Primary Category:** ORDER (100%)\n* **Primary Intent:** cancel_order (100%)\n\n### Recurring Issues & Root Causes\nAcross all analyzed examples, the tickets exclusively center on order cancellations and related customer friction points. The specific recurring issues include:\n\n* **General Cancellation Requests:** Customers seeking direct assistance or instructions on how to cancel an active order or purchase using their Order Number.\n* **Process Confusion & Uncertainty:** Customers experiencing confusion or uncertainty regarding how to execute the self-service cancellation process.\n* **Technical & System Problems:** Customers encountering technical issues or barriers while attempting to cancel orders independently.\n* **Duplicate Orders:** Customers placing accidental duplicate purchases and needing immediate cancellation assistance.\n* **Affordability & Financial Concerns:** Customers requesting cancellations due to financial constraints or affordability issues.\n* **Unwanted Items & Urgency:** Customers expressing urgency or changing their minds about purchases they no longer want.",
+  "estimated_cost_usd_this_run": null
+}
