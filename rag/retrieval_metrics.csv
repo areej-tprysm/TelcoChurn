@@ -1,0 +1,5 @@
+method,questions,recall_at_5
+dense,25,1.0
+bm25,25,0.92
+hybrid,25,1.0
+hybrid_rerank,25,1.0

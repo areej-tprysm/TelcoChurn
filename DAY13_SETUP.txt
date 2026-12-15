@@ -1,0 +1,25 @@
+DAY 13 QUICK START (run from TelcoChurn repository root)
+
+1) Activate your existing venv:
+   .venv\Scripts\Activate.ps1
+
+2) Install:
+   pip install -r rag/requirements.txt
+
+3) Build sections and persist embeddings:
+   python -m rag.ingest
+
+4) Run the 25-question recall@5 benchmark:
+   python -m rag.evaluate
+
+5) Run 10 grounded answers and custom LLM faithfulness judge:
+   python -m rag.faithfulness
+
+6) Test the RAG agent:
+   python agent/day13_agent.py "How can I speak to a human support agent?"
+
+Never add .env to git. Add these lines to the repository-root .gitignore:
+   rag/chroma/
+   rag/__pycache__/
+   rag/data/*.tmp
+Commit the source sections JSONL and the retrieval metrics, but do not commit Chroma's binary index directory.
