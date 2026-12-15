@@ -1,0 +1,102 @@
+[
+  {
+    "question": "How can a customer create a new account?",
+    "expected_section": "ACCOUNT::create_account"
+  },
+  {
+    "question": "I want to permanently remove my account. What should I do?",
+    "expected_section": "ACCOUNT::delete_account"
+  },
+  {
+    "question": "How do I change my account details?",
+    "expected_section": "ACCOUNT::edit_account"
+  },
+  {
+    "question": "I forgot my password. How can I recover access?",
+    "expected_section": "ACCOUNT::recover_password"
+  },
+  {
+    "question": "I am having trouble registering. How can I fix it?",
+    "expected_section": "ACCOUNT::registration_problems"
+  },
+  {
+    "question": "How can I switch to a different account?",
+    "expected_section": "ACCOUNT::switch_account"
+  },
+  {
+    "question": "I need to cancel an order. How do I do that?",
+    "expected_section": "ORDER::cancel_order"
+  },
+  {
+    "question": "Will I be charged a fee if I cancel?",
+    "expected_section": "CANCEL::check_cancellation_fee"
+  },
+  {
+    "question": "How do I contact customer service?",
+    "expected_section": "CONTACT::contact_customer_service"
+  },
+  {
+    "question": "Can I speak to a human support agent?",
+    "expected_section": "CONTACT::contact_human_agent"
+  },
+  {
+    "question": "What delivery options are available?",
+    "expected_section": "DELIVERY::delivery_options"
+  },
+  {
+    "question": "How long does delivery usually take?",
+    "expected_section": "DELIVERY::delivery_period"
+  },
+  {
+    "question": "I want to make a complaint. How do I submit it?",
+    "expected_section": "FEEDBACK::complaint"
+  },
+  {
+    "question": "Where can I leave a review?",
+    "expected_section": "FEEDBACK::review"
+  },
+  {
+    "question": "How can I check an invoice?",
+    "expected_section": "INVOICE::check_invoice"
+  },
+  {
+    "question": "I need to download or get a copy of my invoice.",
+    "expected_section": "INVOICE::get_invoice"
+  },
+  {
+    "question": "Can I make changes to an order I already placed?",
+    "expected_section": "ORDER::change_order"
+  },
+  {
+    "question": "How do I place a new order?",
+    "expected_section": "ORDER::place_order"
+  },
+  {
+    "question": "Which payment methods can I use?",
+    "expected_section": "PAYMENT::check_payment_methods"
+  },
+  {
+    "question": "My payment is failing. How can I resolve the issue?",
+    "expected_section": "PAYMENT::payment_issue"
+  },
+  {
+    "question": "What is the refund policy?",
+    "expected_section": "REFUND::check_refund_policy"
+  },
+  {
+    "question": "How do I request a refund?",
+    "expected_section": "REFUND::get_refund"
+  },
+  {
+    "question": "How can I track my refund?",
+    "expected_section": "REFUND::track_refund"
+  },
+  {
+    "question": "How do I update my shipping address?",
+    "expected_section": "SHIPPING::change_shipping_address"
+  },
+  {
+    "question": "How can I unsubscribe from the newsletter?",
+    "expected_section": "SUBSCRIPTION::newsletter_subscription"
+  }
+]
