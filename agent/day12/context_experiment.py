@@ -615,6 +615,7 @@ if __name__ == "__main__":
         tickets,
         resume=True
     )
+    
     baseline_tokens = baseline["total_tokens"]
     optimized_tokens = optimized["total_tokens"]
 
