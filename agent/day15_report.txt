@@ -1,0 +1,75 @@
+# Day 15: Rebuilding the MCP Agent Using LangChain
+
+## 1. Objective
+
+The objective was to rebuild the existing TelcoChurn MCP agent using LangChain's `create_agent`, load tools from the MCP server using LangChain's MCP adapter, and compare the implementations.
+
+## 2. Implementation
+
+### Day 14: Custom OpenAI SDK Agent
+
+The Day 14 agent was implemented using the OpenAI SDK and MCP Python client.
+
+The code:
+- Connected to the MCP server through Streamable HTTP.
+- Authenticated using a Bearer token.
+- Discovered available tools using `mcp.list_tools()`.
+- Converted MCP tool definitions into OpenAI function-calling format.
+- Read a sample customer resource.
+- Implemented a manual agent loop with a maximum of five iterations.
+- Executed tools using `mcp.call_tool()` and returned results to the LLM.
+
+### Day 15: LangChain Agent
+
+The Day 15 agent was rebuilt using LangChain.
+
+The code:
+- Connected to the same MCP server using the FastMCP client.
+- Authenticated using the existing token.
+- Loaded MCP tools using `MCPAdapter`.
+- Initialized the Gemini model using `ChatGoogleGenerativeAI`.
+- Created the agent using `create_agent`.
+- Invoked the agent using `agent.ainvoke()`.
+- Used LangChain to manage the tool-calling workflow.
+- Extracted and displayed the final response separately from the execution trace.
+
+## 3. Implementation Comparison
+
+| Feature | Day 14 | Day 15 |
+|---|---|---|
+| Framework | OpenAI SDK | LangChain |
+| MCP connection | MCP Python client | FastMCP client |
+| Tool discovery | `mcp.list_tools()` | `adapter.list_tools()` |
+| Tool execution | `mcp.call_tool()` | Managed by LangChain |
+| Agent loop | Manual implementation | Managed by `create_agent` |
+| Iteration limit | Maximum 5 | No explicit limit in the supplied code |
+| Lines of code | 164 | 93 |
+
+Day 15 required 71 fewer lines of code, approximately 43% less than Day 14.
+
+## 4. Comparison Using 10 Test Questions
+
+Both implementations were tested using the same 10 benchmark questions.
+
+| Test | Day 14 | Day 15 |
+|---|---|---|
+| Internet problems | Retrieved irrelevant results and suggested unsupported contact options. | Retrieved irrelevant results but acknowledged the lack of relevant information. |
+| Billing complaints | Retrieved complaint and payment-related information. | Retrieved complaint and payment-related information. |
+| Customer 3668-QPYBK and churn risk | Retrieved customer profile and churn prediction. | Called only the prediction tool and did not retrieve the requested profile. |
+| Payment failures | Retrieved relevant payment information with some extra results. | Retrieved relevant payment information. |
+| Customer 7795-CFOCW | Retrieved and summarized the customer profile. | Retrieved and summarized the customer profile. |
+| Customer 9237-HQITU | Returned approximately 69.14% churn probability and predicted label. | Returned approximately 69.14% churn probability but did not clearly state the predicted label. |
+| Poor customer support | Retrieved relevant contact and complaint information but included placeholders. | Retrieved similar information and included placeholders. |
+| Slow internet connection | Retrieved irrelevant results and acknowledged no direct matches. | Retrieved irrelevant results and acknowledged the mismatch. |
+| Customer profile and services | Retrieved the profile and provided a more complete summary. | Retrieved the profile and summarized services and billing information. |
+| Cancel subscription | Provided cancellation information with source references. | Provided general cancellation steps and contact options that were not verified by the retrieved information. |
+
+## 5. Conclusion
+
+The Day 15 implementation rebuilt the existing MCP agent using LangChain's `create_agent` and MCP adapter.
+
+Compared with the custom OpenAI SDK implementation from Day 14, LangChain required fewer lines of code and managed the agent execution workflow internally.
+
+The 10-question comparison showed that both implementations could access MCP tools and answer customer-support and churn-related questions. However, both also had issues with irrelevant knowledge-base retrieval and tool selection.
+
+This exercise demonstrated the difference between implementing an agent loop manually and using LangChain to manage the agent workflow.
